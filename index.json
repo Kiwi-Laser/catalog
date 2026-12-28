@@ -414,6 +414,222 @@
      "d0cfa6c385f02933e7f6eac2383ea24025a57936ac2aca0aea7758d250856d21"
     ]
    }
+  },
+  {
+   "id": "pandory-es",
+   "kind": "port",
+   "title": "EmulationStation, the menu",
+   "needs": "",
+   "version": 2026122801,
+   "main": "pandory/es/es",
+   "main_sha": "14c5e80c7f237d90366082143546e79f28086344315aa977027629a7d9c1501e",
+   "room": 139198464,
+   "url": "https://github.com/Poligraf/es-pandorydx/releases/download/es-pandorydx-20261228-v77/es-pandory-77.zip",
+   "sha256": "0cec21477a7a2ac5ccea5825aeb3746c0d6895946c30577c5db6cbc87d01cb86",
+   "size": 49590213,
+   "for": "pandory",
+   "once": [
+    "pandory/hypseus/singe/lbh/lbh.commands",
+    "roms_pandory/scripts/cgenius_launcher.sh",
+    "roms_pandory/scripts/hypseus.sh",
+    "roms_pandory/scripts/mame.sh",
+    "roms_pandory/scripts/ob6297.sh",
+    "roms_pandory/scripts/ob6391.sh"
+   ],
+   "known": {
+    "14c5e80c7f237d90366082143546e79f28086344315aa977027629a7d9c1501e": 2026122801,
+    "25b8b1629331d1163c0f0cf9dad321ccb69b166ade7689949f3db018cc645b98": 2026122701,
+    "49416281deb5c4e6c3c5a3bc37c97ba84e14dbbebda81364bd705e5487d6771e": 2026122401,
+    "0b92b86de559774c042b39869a03ce8c571cbc879414dbceae38ef7e0504e59d": 2026122401,
+    "9b9fe7da744cd5ae968ad3d6c43f3791afc3d19b83ce49c6ab44fc9ab554ae53": 2026122401,
+    "a817973c3c311f3937644adedcd5f30b820f0f3d3b9707b9bdc9c4dbda5193a6": 2026122401,
+    "e22ccb30b78b333cf8dde3ebdc8ab03c3e05ae22bfab0553bdb3aa39b7a47c8a": 2026122401,
+    "c9e97e3f3fe9690a6de7e20b194e71550e884f514cec7e7e4e6ab2f07bceaad1": 2026122401,
+    "0b4c18a3f081af569f0e66753d098925e51ed656ccf8ac2f42be07af6df4ceb9": 2026122201,
+    "07282ea707ca50f99402560b93109d4916a7be28414eb8f816a088e7793d8372": 2026122201,
+    "ffce5636423518d1b2ad32ff196cf0888783bfa0bd0f7b861137578f4f7f4c09": 2026122201
+   },
+   "settings": {
+    "pandory/es/defaults/es_input.cfg": [
+     "19d4032edbf44d6fba07bf0a74eea4a4a47c29a7b2dc31792674e025ae59372e"
+    ],
+    "pandory/es/defaults/es_settings.cfg": [
+     "3bd052123ef478ee4199043d1c21e5badb360aab4d68c68e320bed488e3ada1f",
+     "ff13d34b1e145231f6e39375ced3acb1734ad34a09139c338afa184c3dd7f005"
+    ],
+    "pandory/es/es_systems.fallback.cfg": [
+     "a88cfe9e3661607249b16c95a8bfa4e65bcc3ad75258cfaf0abb63f2e62eb5ee"
+    ],
+    "pandory/mpv/conf/input.conf": [
+     "a74d74145e79b03f5072e1488bc7fc2a390c670a7b0636ed15e742823d789222"
+    ],
+    "pandory/mpv/conf/mpv.conf": [
+     "eb217c625496df7e945de7b47e7790e478ce77c28f2b6cd1f0059a2fd3fc021a"
+    ],
+    "pandory/es/home/.emulationstation/es_input.cfg": [
+     "19d4032edbf44d6fba07bf0a74eea4a4a47c29a7b2dc31792674e025ae59372e"
+    ],
+    "pandory/es/home/.emulationstation/es_settings.cfg": [
+     "ff13d34b1e145231f6e39375ced3acb1734ad34a09139c338afa184c3dd7f005"
+    ]
+   }
+  },
+  {
+   "id": "pandory-retroarch",
+   "kind": "port",
+   "title": "RetroArch",
+   "needs": "",
+   "version": 2026122801,
+   "main": "pandory/retroarch/retroarch",
+   "main_sha": "a7fdd5d2144ddac51d566ad4a136c19f9267f018751d3a69026ed57002b980db",
+   "room": 447021056,
+   "url": "https://github.com/Poligraf/retroarch-pandorydx-builder/releases/download/retroarch-pandorydx-20261228/retroarch.zip",
+   "sha256": "490a5432a78d9ee9e6f7a76ef682124af559e5ce6f5dcc47d4325d4a1d12cc87",
+   "size": 151348038,
+   "for": "pandory",
+   "known": {
+    "a7fdd5d2144ddac51d566ad4a136c19f9267f018751d3a69026ed57002b980db": 2026122101,
+    "b6b6febd14b01c898cb4bc08b1372f54bafd13d74b4bd96dbdd372c1c2068818": 2026121901,
+    "c5ca94a24e0158efbf3f042850cca722a50a5b7c5f6c740198f9e1dc73afc673": 2026121801,
+    "55565b1ca40163ebe2352eac75d811511a5c3c9ddb9b43977718723eb8836508": 2026121701
+   },
+   "settings": {
+    "pandory/retroarch/layouts/snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
+    ],
+    "pandory/retroarch/retroarch.overrides.cfg": [
+     "55d42e286d2803f20c7272bcdd72a54f6b0a00ba9b611fc50c1156bd80c0f128",
+     "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a",
+     "7823b6e95ca9207663a76d8e0a3f342abe4b884cd370784e7434a0ffd7a09290",
+     "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4"
+    ],
+    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
+    ],
+    "pandory/retroarch/userdata/retroarch/autoconfig/pdxkbd/Pandory DX Keyboard.cfg": [
+     "7c566aa3effe1a524fcade743bcd583bddd7806b79ffe6d20228a1ac44b3cfa6"
+    ],
+    "pandory/retroarch/retroarch.layout.cfg": [
+     "1f3092aae5fc340d844496508a67b3610a0f0669fcb9b1270876b5247d654c55"
+    ]
+   }
+  },
+  {
+   "id": "pandory-mame",
+   "kind": "port",
+   "title": "MAME 2010",
+   "needs": "MAME 0.139 games in roms/mame2010",
+   "version": 2026122801,
+   "main": "pandory/mame/mame",
+   "main_sha": "636f92c40ca02a849b8e3a1e62ce86866e28518794d522ddb223b0b0ec9c10ae",
+   "room": 31817728,
+   "url": "https://github.com/Poligraf/mame/releases/download/pandorydx-20261228/mame.zip",
+   "sha256": "578c8fcf60156b6401cd52fc9d7ee997d52cd7260eb8822fa1f732de5008b6b7",
+   "size": 12067385,
+   "for": "pandory",
+   "known": {
+    "636f92c40ca02a849b8e3a1e62ce86866e28518794d522ddb223b0b0ec9c10ae": 2026122801,
+    "7e6549ac1e1c04483a813d2ea73e0c70603914fc7e1ba21a8b32413e6f22c226": 2026121501
+   },
+   "settings": {
+    "pandory/mame/mame.ini": [
+     "5016b587ded4e4ab21445950f8dd1c492ad8551e9340c8d1ea85f2f4c2c23af5",
+     "2a02c2846e026a40445d697117b8d6ff3ec0fc3cdd28521c27031d9809aeff75"
+    ],
+    "pandory/mame/ctrlr/pandory.cfg": [
+     "38f9c1c10bc48a13cfe1503586456bb41a7d8897bbd475e3fcc13e7421a7be4a"
+    ]
+   }
+  },
+  {
+   "id": "pandory-geolith",
+   "kind": "port",
+   "title": "Geolith (Neo Geo)",
+   "needs": "Neo Geo games as .neo files, see pandory/geolith/README.txt",
+   "version": 2026122501,
+   "main": "pandory/geolith/geolith",
+   "main_sha": "a4a7977c36a3a2791aa8917349f999801b22a41ff7c8cc94e0a758da0016d6f2",
+   "room": 1081344,
+   "url": "https://github.com/Poligraf/geolith-pandorydx/releases/download/pandorydx-20261225/geolith.zip",
+   "sha256": "6dcca7efaf592678d19615fd7bd9d0df223d5c773990d9b52afe0ec7c05dbf74",
+   "size": 386107,
+   "for": "pandory",
+   "known": {
+    "a4a7977c36a3a2791aa8917349f999801b22a41ff7c8cc94e0a758da0016d6f2": 2026122501
+   },
+   "settings": {}
+  },
+  {
+   "id": "pandory-nestopia",
+   "kind": "port",
+   "title": "Nestopia (NES)",
+   "needs": "NES games in roms_fc",
+   "version": 2026122102,
+   "main": "pandory/nestopia/nestopia",
+   "main_sha": "f5657952e1b496ca6f099e9545ed5b0cd6aa4da3b08bd4ccc0d91c93fd9b675d",
+   "room": 2260992,
+   "url": "https://github.com/Poligraf/nestopia-pandorydx/releases/download/pandorydx-20261221-2/nestopia.zip",
+   "sha256": "2080b5d8a2ff0d5ddccb5b37965ceffe9cb05092981f8b7892b1188fee4f3460",
+   "size": 612519,
+   "for": "pandory",
+   "known": {
+    "f5657952e1b496ca6f099e9545ed5b0cd6aa4da3b08bd4ccc0d91c93fd9b675d": 2026122102
+   },
+   "settings": {}
+  },
+  {
+   "id": "pandory-snes9x",
+   "kind": "port",
+   "title": "Snes9x (SNES)",
+   "needs": "SNES games in roms_sfc",
+   "version": 2026121601,
+   "main": "pandory/snes9x/snes9x",
+   "main_sha": "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57",
+   "room": 2195456,
+   "url": "https://github.com/Poligraf/snes9x/releases/download/pandorydx-20261216/snes9x.zip",
+   "sha256": "864be45968f7e460ee69ca4bf67a0f4f82dcbf60d513bf6f313f4e87a698786e",
+   "size": 859753,
+   "for": "pandory",
+   "known": {
+    "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57": 2026121601
+   },
+   "settings": {}
+  },
+  {
+   "id": "pandory-genesis",
+   "kind": "port",
+   "title": "Genesis Plus GX (Mega Drive)",
+   "needs": "Mega Drive games in roms_md",
+   "version": 2026121701,
+   "main": "pandory/genesis/genesis_plus_gx",
+   "main_sha": "cfa71ecfaf73827a21fe8c5b3d8e00be36fa0e0495611d9eb5381cbe276da7c6",
+   "room": 2326528,
+   "url": "https://github.com/Poligraf/Genesis-Plus-GX/releases/download/pandorydx-20261217/genesis.zip",
+   "sha256": "4f19f6935dd41143e53f4b9c30bc3c7a20c9a1b730fcd5009574fa4a8569bd38",
+   "size": 571673,
+   "for": "pandory",
+   "known": {
+    "cfa71ecfaf73827a21fe8c5b3d8e00be36fa0e0495611d9eb5381cbe276da7c6": 2026121701
+   },
+   "settings": {}
+  },
+  {
+   "id": "pandory-vice",
+   "kind": "port",
+   "title": "VICE (C64)",
+   "needs": "C64 games, see pandory/vice/README.txt",
+   "version": 2026121601,
+   "main": "pandory/vice/x64sc",
+   "main_sha": "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9",
+   "room": 19824640,
+   "url": "https://github.com/Poligraf/vice-3.10-pandorydx/releases/download/pandorydx-20261216/vice_c64.zip",
+   "sha256": "26ef955964e643860f1f3684f9c47d28824edfa93d6459b7cfc98fdd9a31d3a6",
+   "size": 2161656,
+   "for": "pandory",
+   "known": {
+    "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9": 2026121601
+   },
+   "settings": {}
   }
  ]
 }
