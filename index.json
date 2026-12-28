@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "installer": {
+  "version": 20261228,
+  "url": "https://github.com/Kiwi-Laser/installer/releases"
+ },
+ "packs": [
+  {
+   "id": "cps2",
+   "type": "builder",
+   "version": 20261228,
+   "title": "CPS-1 and CPS-2 recomps",
+   "tools": [
+    "cps2-sdk-1"
+   ],
+   "url": "files/cps2-20261228.tar.gz",
+   "sha256": "f0a0918cf8f8aa5c08d584618a1dde1c742a7c2f7a2b356b888c1831ec97cc6d",
+   "size": 11372020
+  },
+  {
+   "id": "ultracombo",
+   "type": "builder",
+   "version": 20261229,
+   "title": "Killer Instinct (UltraCombo)",
+   "tools": [
+    "linaro-1"
+   ],
+   "url": "files/ultracombo-20261229.tar.gz",
+   "sha256": "7642ce000be9912179f8736d53cc2f61a7746a9488997f444467f3817aa2b5b7",
+   "size": 1561032
+  }
+ ]
+}
