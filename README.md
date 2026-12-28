@@ -1,10 +1,11 @@
 # Kiwilaser catalogue
 
-The list of recomps the [Kiwilaser Installer](https://github.com/Kiwi-Laser/installer) can build. The installer reads it by itself; there is nothing
+The list of everything the [Kiwilaser Installer](https://github.com/Kiwi-Laser/installer) can build, add or update: recomps, ready ports, and newer
+parts of kiwilaser itself. The installer reads it by itself; there is nothing
 to download here by hand.
 
-- `index.json`: the packs, their versions and checksums. `index.sig`: its signature. The installer ignores a list that is not signed.
-- `files/`: the packs. They hold builder scripts and source code, **no games**: every game is built on your own PC from your own ROMs.
+- `index.json`: what there is, with versions and checksums. `index.sig`: its signature. The installer ignores a list that is not signed.
+- `files/`: the recomp packs and newer parts. Ports are taken from their own GitHub releases. The packs hold builder scripts and source code, **no games**: every game is built on your own PC from your own ROMs.
 
 | Pack | Games | Source | Licence |
 |---|---|---|---|

@@ -8,11 +8,11 @@
   {
    "id": "cps2",
    "type": "builder",
-   "version": 20261228,
    "title": "CPS-1 and CPS-2 recomps",
    "tools": [
     "cps2-sdk-1"
    ],
+   "version": 20261228,
    "url": "files/cps2-20261228.tar.gz",
    "sha256": "f0a0918cf8f8aa5c08d584618a1dde1c742a7c2f7a2b356b888c1831ec97cc6d",
    "size": 11372020
@@ -20,14 +20,400 @@
   {
    "id": "ultracombo",
    "type": "builder",
-   "version": 20261229,
    "title": "Killer Instinct (UltraCombo)",
    "tools": [
     "linaro-1"
    ],
+   "version": 20261229,
    "url": "files/ultracombo-20261229.tar.gz",
    "sha256": "7642ce000be9912179f8736d53cc2f61a7746a9488997f444467f3817aa2b5b7",
    "size": 1561032
+  }
+ ],
+ "packages": [
+  {
+   "id": "amiberry",
+   "kind": "port",
+   "title": "Amiberry (Amiga)",
+   "needs": "Kickstart ROMs in roms_pandory/bios",
+   "version": 2026122602,
+   "main": "pandory/amiberry/amiberry",
+   "main_sha": "41f7821215842d1f260deb0ab88deba9a4b7d203ec66b305698764e3d6bced62",
+   "room": 31424512,
+   "url": "https://github.com/Poligraf/amiberry/releases/download/pandorydx-20261226-2/amiberry.zip",
+   "sha256": "3b25f29f9458a5aadcd7888192435cfb1bffc128ad8706ff0a9cc42fb40702e4",
+   "size": 8075537,
+   "known": {
+    "41f7821215842d1f260deb0ab88deba9a4b7d203ec66b305698764e3d6bced62": 2026122602,
+    "8a28aedc235e05e8e51621513d8cfa151a1ee003913948753df90bd1eeeb4b10": 2026122601
+   },
+   "settings": {
+    "pandory/amiberry/conf/amiberry.conf": [
+     "ddbc9c05de2b1a675132e0310f86403dc29b5234fea7df61b65b0c71a61683b8"
+    ],
+    "pandory/amiberry/conf/amiberry-osx.conf": [
+     "f457677b6de2dc85e58980198dbca5aad112cebbd8e7b8c931e8904ee9735a3b"
+    ]
+   }
+  },
+  {
+   "id": "cannonball",
+   "kind": "port",
+   "title": "CannonBall (OutRun)",
+   "needs": "OutRun ROMs, see pandory/cannonball/README.txt",
+   "version": 2026121701,
+   "main": "pandory/cannonball/cannonball",
+   "main_sha": "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed",
+   "room": 1245184,
+   "url": "https://github.com/Poligraf/cannonball/releases/download/pandorydx-20261217/cannonball.zip",
+   "sha256": "f13cdb6366c7b27e621adf93091842f04ec37e076732e34a8cffc99bdae2ab5d",
+   "size": 243941,
+   "known": {
+    "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed": 2026121701
+   },
+   "settings": {
+    "pandory/cannonball/config.xml": [
+     "6dfc2e6592acd4c957dfe572dd3f5e0a995f7d6c4856a0a906f61e9ea4accf70"
+    ]
+   }
+  },
+  {
+   "id": "cgenius",
+   "kind": "port",
+   "title": "Commander Genius (Commander Keen)",
+   "needs": "Commander Keen game files, see pandory/cgenius/README.txt",
+   "version": 2026122501,
+   "main": "pandory/cgenius/CGeniusExe",
+   "main_sha": "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192",
+   "room": 6520832,
+   "url": "https://github.com/Poligraf/Commander-Genius/releases/download/pandorydx-20261225/cgenius.zip",
+   "sha256": "afc64ad9d97142852177ed6ba47b338b1d819e1ab60d490d7071c99512441f42",
+   "size": 1670705,
+   "known": {
+    "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192": 2026122501
+   },
+   "settings": {}
+  },
+  {
+   "id": "dosbox",
+   "kind": "port",
+   "title": "DOSBox",
+   "needs": "DOS games, each in a folder in pandory/dosbox/games",
+   "version": 2026121801,
+   "main": "pandory/dosbox/dosbox",
+   "main_sha": "2801724f23cb30edfe5bab9c9b1a3163029218d33943e66e02ded946f5f83a88",
+   "room": 2097152,
+   "url": "https://github.com/Poligraf/dosbox-pandorydx/releases/download/pandorydx-20261218/dosbox.zip",
+   "sha256": "9c5c53cb31d2235694210c574f890c93813d430aec13381c3c8cf60ad399eb2f",
+   "size": 860254,
+   "known": {
+    "2801724f23cb30edfe5bab9c9b1a3163029218d33943e66e02ded946f5f83a88": 2026121801
+   },
+   "settings": {
+    "pandory/dosbox/pandory.conf": [
+     "0143408eb6b488a40a87a16fc89dfde17d0837b6de59558f974f30d57426c145"
+    ]
+   }
+  },
+  {
+   "id": "fceux",
+   "kind": "port",
+   "title": "FCEUX (NES)",
+   "needs": "NES games in roms_fc",
+   "version": 2026121701,
+   "main": "pandory/fceux/fceux",
+   "main_sha": "38ba9d9fe0576cccfd6febb559c5969e78c22e705db327ecbd7031bb2a1aa2a3",
+   "room": 1081344,
+   "url": "https://github.com/Poligraf/fceux/releases/download/pandorydx-20261217/fceux.zip",
+   "sha256": "3b837f0dfea774bc72d293fa4a988f675bb94dd4ae8f2a9c0a6656ec36f75ab7",
+   "size": 458076,
+   "known": {
+    "38ba9d9fe0576cccfd6febb559c5969e78c22e705db327ecbd7031bb2a1aa2a3": 2026121701
+   },
+   "settings": {}
+  },
+  {
+   "id": "hypseus",
+   "kind": "port",
+   "title": "Hypseus Singe (laserdisc games)",
+   "needs": "laserdisc games, see pandory/hypseus/README.txt",
+   "version": 2026121501,
+   "main": "pandory/hypseus/hypseus",
+   "main_sha": "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6",
+   "room": 20152320,
+   "url": "https://github.com/Poligraf/hypseus-singe-2.12.1/releases/download/pandorydx-20261215/hypseus.zip",
+   "sha256": "2f45b176cd8014ec152189dd19af2aa7fa597874b1b74e9a36fa6e1b6117b421",
+   "size": 10032122,
+   "known": {
+    "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6": 2026121501
+   },
+   "settings": {
+    "pandory/hypseus/hypinput.ini": [
+     "05bfab9541da2668c3c329c6272cd96e00c13db8f0a206b550df788cc676350a"
+    ]
+   }
+  },
+  {
+   "id": "issd",
+   "kind": "port",
+   "title": "International Superstar Soccer Deluxe",
+   "needs": "your ROM, see pandory/issd/README.txt",
+   "version": 2026121601,
+   "main": "pandory/issd/ISSDNative",
+   "main_sha": "a642962a05afd4cd788ba6d54390edcc8a892f608314371212214434e2e794a9",
+   "room": 12845056,
+   "url": "https://github.com/Poligraf/issd-native/releases/download/pandorydx-20261216/issd.zip",
+   "sha256": "cb153b914bcb54362422e031699c157eb10d672fd37a0f307cfd94306a495de7",
+   "size": 4582558,
+   "known": {
+    "a642962a05afd4cd788ba6d54390edcc8a892f608314371212214434e2e794a9": 2026121601
+   },
+   "settings": {}
+  },
+  {
+   "id": "jazz2",
+   "kind": "port",
+   "title": "Jazz Jackrabbit 2",
+   "needs": "the original game's files in pandory/jazz2/Source",
+   "version": 2026122101,
+   "main": "pandory/jazz2/jazz2",
+   "main_sha": "e1ba0943c9545477b5ad66a27c30f03f026d73829907adc102d445f9366a2c2a",
+   "room": 48922624,
+   "url": "https://github.com/Poligraf/jazz2-native/releases/download/pandorydx-20261221/jazz2.zip",
+   "sha256": "847c4710701a97eb1978c01f0451428a3887f9aa845687e4ed064a7afab1ee51",
+   "size": 9451554,
+   "known": {
+    "e1ba0943c9545477b5ad66a27c30f03f026d73829907adc102d445f9366a2c2a": 2026122101
+   },
+   "settings": {
+    "pandory/jazz2/alsoft.conf": [
+     "e00e0b603ebf7e3ff5984f0205cd86f589e01cf146b94252d7b51963e5a7ff3a"
+    ]
+   }
+  },
+  {
+   "id": "mvc2",
+   "kind": "port",
+   "title": "Marvel vs. Capcom 2",
+   "needs": "your game files, see pandory/mvc2/README.txt",
+   "version": 2026122802,
+   "main": "pandory/mvc2/mvc2",
+   "main_sha": "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac",
+   "room": 5406720,
+   "url": "https://github.com/Poligraf/mvc2-naomi-dc/releases/download/pandorydx-20261228-2/mvc2.zip",
+   "sha256": "ee1ad0530a1db7d0d80fb6405d2f368b911265c1ea7d6678a6487ea509757f08",
+   "size": 2870068,
+   "known": {
+    "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac": 2026122802
+   },
+   "settings": {}
+  },
+  {
+   "id": "nhl94",
+   "kind": "port",
+   "title": "NHL '94",
+   "needs": "your cartridge ROM, see pandory/nhl94/README.txt",
+   "version": 2026122201,
+   "main": "pandory/nhl94/nhl94",
+   "main_sha": "6e2822647e7c4a968eabddd34aad9b1babbf87097b68da31df3f51ddd4f21430",
+   "room": 1933312,
+   "url": "https://github.com/Poligraf/ninety-four/releases/download/pandorydx-20261222/nhl94.zip",
+   "sha256": "001ba2d312662e6defc8cd911504ba01877e80c9bb8eeb1a7588e064875aba49",
+   "size": 846461,
+   "known": {
+    "6e2822647e7c4a968eabddd34aad9b1babbf87097b68da31df3f51ddd4f21430": 2026122201
+   },
+   "settings": {}
+  },
+  {
+   "id": "openclaw",
+   "kind": "port",
+   "title": "OpenClaw (Captain Claw)",
+   "needs": "CLAW.REZ from your own CD in pandory/openclaw",
+   "version": 2026122501,
+   "main": "pandory/openclaw/openclaw",
+   "main_sha": "b25441f1715d3fb464a68f285d23eb7e71367254f4214c533731f3d0e6743a60",
+   "room": 21987328,
+   "url": "https://github.com/Poligraf/OpenClaw/releases/download/pandorydx-20261225/openclaw.zip",
+   "sha256": "34286be0e051613973b9b015f33aad32dc00052789ee830f82dd79e2c0426e47",
+   "size": 7336075,
+   "known": {
+    "b25441f1715d3fb464a68f285d23eb7e71367254f4214c533731f3d0e6743a60": 2026122501,
+    "ca581d844012a3e7ab778c1f8558c9d4fac783fdca5f3bd2fd6df77cdda3ebe7": 2026102701
+   },
+   "settings": {
+    "pandory/openclaw/config.xml": [
+     "8563efc031e5ebe54cc3f8136d0e662982eb4b1bb6760351978c6268d561d350",
+     "f5e6dc3bdb88f15c73a1e04de2eac78f38fefeb08af6655926436668e5acb096"
+    ]
+   }
+  },
+  {
+   "id": "openjazz",
+   "kind": "port",
+   "title": "OpenJazz (Jazz Jackrabbit)",
+   "needs": "the original game's files in pandory/openjazz/data",
+   "version": 2026122203,
+   "main": "pandory/openjazz/OpenJazz",
+   "main_sha": "7250f0797def121e85969b34c2dc883bd761891bdf87cfba2b72ddd40db106f1",
+   "room": 622592,
+   "url": "https://github.com/Poligraf/openjazz/releases/download/pandorydx-20261222-3/openjazz.zip",
+   "sha256": "e48ac39a5e0c970081de9969afbc5bf3112df6900e9b1cce07df9fe101a7549a",
+   "size": 188882,
+   "known": {
+    "7250f0797def121e85969b34c2dc883bd761891bdf87cfba2b72ddd40db106f1": 2026122203,
+    "dc1d79645dc1c09a0cfe33365a4fab151167e8fe4386658b81d8153b7fc4e503": 2026122202,
+    "58e5ea6c4c03c7e3935852c077145452188553195dd579e572e16a9156e55759": 2026122201
+   },
+   "settings": {}
+  },
+  {
+   "id": "opentyrian",
+   "kind": "port",
+   "title": "OpenTyrian",
+   "needs": "",
+   "version": 2026122201,
+   "main": "pandory/opentyrian/opentyrian",
+   "main_sha": "68161849231e163702f1a959b0a0d89721c6d7225775aca3017e28cb5fbac046",
+   "room": 16187392,
+   "url": "https://github.com/Poligraf/opentyrian/releases/download/pandorydx-20261222/opentyrian.zip",
+   "sha256": "909185660467665b0a44d7dbb729ea0950eb253a83da5a28d8ac8637518a576b",
+   "size": 4581799,
+   "known": {
+    "68161849231e163702f1a959b0a0d89721c6d7225775aca3017e28cb5fbac046": 2026122201
+   },
+   "settings": {
+    "pandory/opentyrian/data/setup.ini": [
+     "06b9345543385b2b7249b45e50236dcb5f718ba688992038bbabafee92b6839d"
+    ]
+   }
+  },
+  {
+   "id": "outrunners",
+   "kind": "port",
+   "title": "OutRunners",
+   "needs": "orunners.zip in pandory/outrunners",
+   "version": 2026122201,
+   "main": "pandory/outrunners/OutRunners",
+   "main_sha": "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e",
+   "room": 1474560,
+   "url": "https://github.com/Poligraf/outrunners-port/releases/download/pandorydx-20261222/outrunners.zip",
+   "sha256": "5aeafd1971ab3f32d14fdedae4d3dbbb2aa8f8726a1acaa9d3e216b9d44e5533",
+   "size": 335408,
+   "known": {
+    "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e": 2026122201
+   },
+   "settings": {}
+  },
+  {
+   "id": "sdlpop",
+   "kind": "port",
+   "title": "Prince of Persia (SDLPoP)",
+   "needs": "",
+   "version": 2026121504,
+   "main": "pandory/sdlpop/prince",
+   "main_sha": "4b9df6fdfdde8c8b3b4702f070edb5a26e95b406750f3503ce0c6d87605ba844",
+   "room": 68714496,
+   "url": "https://github.com/Poligraf/SDLPoP/releases/download/pandorydx-20261215-4/sdlpop.zip",
+   "sha256": "d330b00459817bb859c8ee080a564922dfd3bf4f65eaf431577c01ba26fe5b91",
+   "size": 798054,
+   "known": {
+    "4b9df6fdfdde8c8b3b4702f070edb5a26e95b406750f3503ce0c6d87605ba844": 2026121504,
+    "9337d231a8ae2921d0dbca0554c676a578a27089f543baf34de22d8390385c1a": 2026121503,
+    "d3d877ea9b5721e0d4c563da79554d16d1732716e70607cd81dd6b914d3f33b9": 2026121502,
+    "ea294903a0c43d38f778a8650cd0f7f20d2937de997e718554d93a5386d2307f": 2026121501,
+    "befe0be3198be47073c52f7911739a75047c880cd13d6f5e7d7ef2e5e6d66e13": 2026102701
+   },
+   "settings": {
+    "pandory/sdlpop/SDLPoP.ini": [
+     "927ab98e56c893a5a1cdb8ebd436b380e08dbde43cd7ff8887fb59ab274a3f80",
+     "e1454e8d77f6a5aec83d3ce7fb74b46f6f72e8c8caf15dddb165be9430cbb5e0"
+    ],
+    "pandory/sdlpop/SDLPoP.cfg": [
+     "39ff770f38139b4005a487a17bb0fde5bdfd04d9f7e41f8da2421c5e5f047071"
+    ],
+    "pandory/sdlpop/doc/mod.ini": [
+     "c1703c5da8e24466b10a33a48176e302703690cd83a7a4c1da06ce02ec190171"
+    ]
+   }
+  },
+  {
+   "id": "sfiii",
+   "kind": "port",
+   "title": "Street Fighter III",
+   "needs": "sfiiin.zip in pandory/sfiii/roms",
+   "version": 2026122601,
+   "main": "pandory/sfiii/sfiii",
+   "main_sha": "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8",
+   "room": 5734400,
+   "url": "https://github.com/Poligraf/sfIII-cps3-port/releases/download/pandorydx-20261226/sfiii.zip",
+   "sha256": "a5ac4d0c6e4105d32504298c5abadc35fb941e4aa118ca4acbad4b5ec1085391",
+   "size": 1428151,
+   "known": {
+    "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8": 2026122601
+   },
+   "settings": {}
+  },
+  {
+   "id": "simpsons",
+   "kind": "port",
+   "title": "The Simpsons",
+   "needs": "simpsons.zip in pandory/simpsons",
+   "version": 2026121601,
+   "main": "pandory/simpsons/Simpsons",
+   "main_sha": "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe",
+   "room": 4849664,
+   "url": "https://github.com/Poligraf/simpsons-port/releases/download/pandorydx-20261216/simpsons.zip",
+   "sha256": "afe7f759953227b59ac57fd30bd2722f383462212cb32ecfc5fe913ace402e2e",
+   "size": 1752061,
+   "known": {
+    "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe": 2026121601
+   },
+   "settings": {}
+  },
+  {
+   "id": "tmnt",
+   "kind": "port",
+   "title": "Teenage Mutant Ninja Turtles",
+   "needs": "the arcade ROMs, see pandory/tmnt/README.txt",
+   "version": 2026121602,
+   "main": "pandory/tmnt/TMNT",
+   "main_sha": "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9",
+   "room": 4358144,
+   "url": "https://github.com/Poligraf/tmnt-port/releases/download/pandorydx-20261216-2/tmnt.zip",
+   "sha256": "6185bb90b4c72e1331e03923100becedbf70ad5cc85d7843e9277731f162de02",
+   "size": 1269414,
+   "known": {
+    "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9": 2026121602
+   },
+   "settings": {}
+  },
+  {
+   "id": "vulture",
+   "kind": "port",
+   "title": "Vulture (NetHack)",
+   "needs": "",
+   "version": 2026122501,
+   "main": "pandory/vulture/vulture-nethack",
+   "main_sha": "530f87b33d91ffbda02c4cd1a6a415ad763cfd4679d6364ab4a4c21986b099ef",
+   "room": 203882496,
+   "url": "https://github.com/Poligraf/vulture-pandorydx/releases/download/pandorydx-20261225/vulture.zip",
+   "sha256": "cad7a4d2f77c6d1049688bab96012fcaa8ce7c033b9bfeda3541ac52c6c0acd6",
+   "size": 43686516,
+   "known": {
+    "530f87b33d91ffbda02c4cd1a6a415ad763cfd4679d6364ab4a4c21986b099ef": 2026122501
+   },
+   "settings": {
+    "pandory/vulture/config/vulture.conf": [
+     "2fb6058fb96484d0a74430c27e1fc52a0471d6ccad6b48d7238d15c97009272d"
+    ],
+    "pandory/vulture/config/vulture_tiles.conf": [
+     "827a585c554579d62d8e77df8b49a110e364dfe602cf8d1f4f0aa38b880f6fb8"
+    ],
+    "pandory/vulture/config/vulture_sounds.conf": [
+     "d0cfa6c385f02933e7f6eac2383ea24025a57936ac2aca0aea7758d250856d21"
+    ]
+   }
   }
  ]
 }
