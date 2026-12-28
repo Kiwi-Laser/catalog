@@ -8,7 +8,7 @@ to download here by hand.
 
 | Pack | Games | Source | Licence |
 |---|---|---|---|
-| `cps2` | CPS-1 and CPS-2 | cps2recomp, Pandory port | GPL-3.0 |
+| `cps2` | CPS-1 and CPS-2 | [cps2recomp](https://github.com/Poligraf/cps2recomp), Pandory port | GPL-3.0 |
 | `ultracombo` | Killer Instinct 1 and 2 | [UltraCombo](https://github.com/Poligraf/UltraCombo), Pandory port | MIT |
 
 Do not edit `index.json` by hand: the signature would no longer match. How to add or update a pack:
