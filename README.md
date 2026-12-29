@@ -59,7 +59,7 @@ choose **Store** and mark them. On Windows this needs WSL, Microsoft's Linux par
 | Recomp | What it is | What you add | Version | Source |
 |---|---|---|---|---|
 | **CPS-1 and CPS-2 recomps** | Capcom arcade games such as Final Fight, 96 in all | your ROM sets as zips (CPS-2 games with their .key file, as in a current MAME) | 2026-12-30 | [cps2recomp](https://github.com/Poligraf/cps2recomp), GPL-3.0 |
-| **Killer Instinct 1 and 2 (UltraCombo)** | The two arcade games | MAME's kinst.zip + kinst.chd and/or kinst2.zip + kinst2.chd | 2026-12-30 | [UltraCombo](https://github.com/Poligraf/UltraCombo), MIT |
+| **Killer Instinct 1 and 2 (UltraCombo)** | The two arcade games | MAME's kinst.zip + kinst.chd and/or kinst2.zip + kinst2.chd | 2026-12-31 | [UltraCombo](https://github.com/Poligraf/UltraCombo), MIT |
 
 ## Pandory cards
 

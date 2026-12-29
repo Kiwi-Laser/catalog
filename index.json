@@ -5,8 +5,8 @@
   "home": 20261229,
   "news": "more boxes are known, and a button to report problems",
   "url": "files/app-20261230.zip",
-  "sha256": "c6bc8948b640dfd76cd158494fc958a19a5c241eb77dff632c4371812c4de9d3",
-  "size": 1661362
+  "sha256": "4aec845b4f128355fe44e14b38e7272af891f8cff98f4e356ab1067bf91a54e8",
+  "size": 1661589
  },
  "installer": {
   "version": 20261229,
@@ -40,10 +40,10 @@
    "needs": "MAME's kinst.zip + kinst.chd and/or kinst2.zip + kinst2.chd",
    "about": "The two arcade games",
    "source": "[UltraCombo](https://github.com/Poligraf/UltraCombo), MIT",
-   "version": 20261230,
-   "url": "files/ultracombo-20261230.tar.gz",
-   "sha256": "6aa859d28ec6d31f4f1310c8d37f27f402fd3478c57a0ca1a9011a84a6a51299",
-   "size": 1563296
+   "version": 20261231,
+   "url": "files/ultracombo-20261231.tar.gz",
+   "sha256": "6c2a913b979d8e6286d4c7de7fb68e6ee73acd223df7a54faa8ff08bb292ec64",
+   "size": 1564063
   }
  ],
  "packages": [
