@@ -1,7 +1,7 @@
 {
  "format": 1,
  "installer": {
-  "version": 20261228,
+  "version": 20261229,
   "url": "https://github.com/Kiwi-Laser/installer/releases"
  },
  "packs": [
@@ -12,35 +12,196 @@
    "tools": [
     "cps2-sdk-1"
    ],
-   "version": 20261228,
-   "url": "files/cps2-20261228.tar.gz",
-   "sha256": "f0a0918cf8f8aa5c08d584618a1dde1c742a7c2f7a2b356b888c1831ec97cc6d",
-   "size": 11372020
+   "games": 20261228,
+   "needs": "your ROM sets as zips (CPS-2 games with their .key file, as in a current MAME)",
+   "about": "Capcom arcade games such as Final Fight, 96 in all",
+   "source": "[cps2recomp](https://github.com/Poligraf/cps2recomp), GPL-3.0",
+   "version": 20261230,
+   "url": "files/cps2-20261230.tar.gz",
+   "sha256": "74adbc101900854b4bc6e3fd4c05f18d00c5c822132d60a3e56a12a97e32b820",
+   "size": 11370899
   },
   {
    "id": "ultracombo",
    "type": "builder",
-   "title": "Killer Instinct (UltraCombo)",
+   "title": "Killer Instinct 1 and 2 (UltraCombo)",
    "tools": [
     "linaro-1"
    ],
-   "version": 20261229,
-   "url": "files/ultracombo-20261229.tar.gz",
-   "sha256": "7642ce000be9912179f8736d53cc2f61a7746a9488997f444467f3817aa2b5b7",
-   "size": 1561032
+   "games": 20261228,
+   "needs": "MAME's kinst.zip + kinst.chd and/or kinst2.zip + kinst2.chd",
+   "about": "The two arcade games",
+   "source": "[UltraCombo](https://github.com/Poligraf/UltraCombo), MIT",
+   "version": 20261230,
+   "url": "files/ultracombo-20261230.tar.gz",
+   "sha256": "6aa859d28ec6d31f4f1310c8d37f27f402fd3478c57a0ca1a9011a84a6a51299",
+   "size": 1563296
   }
  ],
  "packages": [
+  {
+   "id": "cannonball",
+   "kind": "port",
+   "title": "CannonBall (OutRun)",
+   "needs": "OutRun ROMs, see pandory/cannonball/README.txt",
+   "section": "Arcade",
+   "version": 2026121701,
+   "main": "pandory/cannonball/cannonball",
+   "main_sha": "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed",
+   "room": 1245184,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/cannonball-2026121701/cannonball.zip",
+   "sha256": "f13cdb6366c7b27e621adf93091842f04ec37e076732e34a8cffc99bdae2ab5d",
+   "size": 243941,
+   "known": {
+    "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed": 2026121701
+   },
+   "settings": {
+    "pandory/cannonball/config.xml": [
+     "6dfc2e6592acd4c957dfe572dd3f5e0a995f7d6c4856a0a906f61e9ea4accf70"
+    ]
+   }
+  },
+  {
+   "id": "hypseus",
+   "kind": "port",
+   "title": "Hypseus Singe (laserdisc games)",
+   "needs": "laserdisc games, see pandory/hypseus/README.txt",
+   "section": "Arcade",
+   "version": 2026121501,
+   "main": "pandory/hypseus/hypseus",
+   "main_sha": "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6",
+   "room": 20152320,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/hypseus-2026121501/hypseus.zip",
+   "sha256": "2f45b176cd8014ec152189dd19af2aa7fa597874b1b74e9a36fa6e1b6117b421",
+   "size": 10032122,
+   "known": {
+    "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6": 2026121501
+   },
+   "settings": {
+    "pandory/hypseus/hypinput.ini": [
+     "05bfab9541da2668c3c329c6272cd96e00c13db8f0a206b550df788cc676350a"
+    ]
+   }
+  },
+  {
+   "id": "mvc2",
+   "kind": "port",
+   "title": "Marvel vs. Capcom 2",
+   "needs": "your game files, see pandory/mvc2/README.txt",
+   "section": "Arcade",
+   "version": 2026122802,
+   "main": "pandory/mvc2/mvc2",
+   "main_sha": "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac",
+   "room": 5406720,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/mvc2-2026122802/mvc2.zip",
+   "sha256": "ee1ad0530a1db7d0d80fb6405d2f368b911265c1ea7d6678a6487ea509757f08",
+   "size": 2870068,
+   "known": {
+    "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac": 2026122802
+   },
+   "settings": {}
+  },
+  {
+   "id": "nbajam",
+   "kind": "port",
+   "title": "NBA Jam",
+   "needs": "nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip in pandory/nbajam/roms",
+   "section": "Arcade",
+   "version": 2026122201,
+   "main": "pandory/nbajam/NBAJamRecomp",
+   "main_sha": "1410f1f9a84c6c795ad7dd33f1fa71b588d0bbbf0d4723758b82a48ac6e59416",
+   "room": 2359296,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/nbajam-2026122201/nbajam.zip",
+   "sha256": "b09cacb2ea02ffe8a0a1e7eb4f56e82b7a35c0b3b203404f55d080b87e6cb9fb",
+   "size": 843004,
+   "known": {
+    "1410f1f9a84c6c795ad7dd33f1fa71b588d0bbbf0d4723758b82a48ac6e59416": 2026122201
+   },
+   "settings": {}
+  },
+  {
+   "id": "outrunners",
+   "kind": "port",
+   "title": "OutRunners",
+   "needs": "orunners.zip in pandory/outrunners",
+   "section": "Arcade",
+   "version": 2026122201,
+   "main": "pandory/outrunners/OutRunners",
+   "main_sha": "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e",
+   "room": 1474560,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/outrunners-2026122201/outrunners.zip",
+   "sha256": "5aeafd1971ab3f32d14fdedae4d3dbbb2aa8f8726a1acaa9d3e216b9d44e5533",
+   "size": 335408,
+   "known": {
+    "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e": 2026122201
+   },
+   "settings": {}
+  },
+  {
+   "id": "sfiii",
+   "kind": "port",
+   "title": "Street Fighter III",
+   "needs": "sfiiin.zip in pandory/sfiii/roms",
+   "section": "Arcade",
+   "version": 2026122601,
+   "main": "pandory/sfiii/sfiii",
+   "main_sha": "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8",
+   "room": 5734400,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/sfiii-2026122601/sfiii.zip",
+   "sha256": "a5ac4d0c6e4105d32504298c5abadc35fb941e4aa118ca4acbad4b5ec1085391",
+   "size": 1428151,
+   "known": {
+    "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8": 2026122601
+   },
+   "settings": {}
+  },
+  {
+   "id": "tmnt",
+   "kind": "port",
+   "title": "Teenage Mutant Ninja Turtles",
+   "needs": "the arcade ROMs, see pandory/tmnt/README.txt",
+   "section": "Arcade",
+   "version": 2026121602,
+   "main": "pandory/tmnt/TMNT",
+   "main_sha": "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9",
+   "room": 4358144,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/tmnt-2026121602/tmnt.zip",
+   "sha256": "6185bb90b4c72e1331e03923100becedbf70ad5cc85d7843e9277731f162de02",
+   "size": 1269414,
+   "known": {
+    "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9": 2026121602
+   },
+   "settings": {}
+  },
+  {
+   "id": "simpsons",
+   "kind": "port",
+   "title": "The Simpsons",
+   "needs": "simpsons.zip in pandory/simpsons",
+   "section": "Arcade",
+   "version": 2026121601,
+   "main": "pandory/simpsons/Simpsons",
+   "main_sha": "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe",
+   "room": 4849664,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/simpsons-2026121601/simpsons.zip",
+   "sha256": "afe7f759953227b59ac57fd30bd2722f383462212cb32ecfc5fe913ace402e2e",
+   "size": 1752061,
+   "known": {
+    "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe": 2026121601
+   },
+   "settings": {}
+  },
   {
    "id": "amiberry",
    "kind": "port",
    "title": "Amiberry (Amiga)",
    "needs": "Kickstart ROMs in roms_pandory/bios",
+   "section": "Emulators",
    "version": 2026122602,
    "main": "pandory/amiberry/amiberry",
    "main_sha": "41f7821215842d1f260deb0ab88deba9a4b7d203ec66b305698764e3d6bced62",
    "room": 31424512,
-   "url": "https://github.com/Poligraf/amiberry/releases/download/pandorydx-20261226-2/amiberry.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/amiberry-2026122602/amiberry.zip",
    "sha256": "3b25f29f9458a5aadcd7888192435cfb1bffc128ad8706ff0a9cc42fb40702e4",
    "size": 8075537,
    "known": {
@@ -57,53 +218,16 @@
    }
   },
   {
-   "id": "cannonball",
-   "kind": "port",
-   "title": "CannonBall (OutRun)",
-   "needs": "OutRun ROMs, see pandory/cannonball/README.txt",
-   "version": 2026121701,
-   "main": "pandory/cannonball/cannonball",
-   "main_sha": "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed",
-   "room": 1245184,
-   "url": "https://github.com/Poligraf/cannonball/releases/download/pandorydx-20261217/cannonball.zip",
-   "sha256": "f13cdb6366c7b27e621adf93091842f04ec37e076732e34a8cffc99bdae2ab5d",
-   "size": 243941,
-   "known": {
-    "d2d5782c55769a7c76f9ca1cf2669431a962adf2c100b0d28ebad4f5de565fed": 2026121701
-   },
-   "settings": {
-    "pandory/cannonball/config.xml": [
-     "6dfc2e6592acd4c957dfe572dd3f5e0a995f7d6c4856a0a906f61e9ea4accf70"
-    ]
-   }
-  },
-  {
-   "id": "cgenius",
-   "kind": "port",
-   "title": "Commander Genius (Commander Keen)",
-   "needs": "Commander Keen game files, see pandory/cgenius/README.txt",
-   "version": 2026122501,
-   "main": "pandory/cgenius/CGeniusExe",
-   "main_sha": "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192",
-   "room": 6520832,
-   "url": "https://github.com/Poligraf/Commander-Genius/releases/download/pandorydx-20261225/cgenius.zip",
-   "sha256": "afc64ad9d97142852177ed6ba47b338b1d819e1ab60d490d7071c99512441f42",
-   "size": 1670705,
-   "known": {
-    "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192": 2026122501
-   },
-   "settings": {}
-  },
-  {
    "id": "dosbox",
    "kind": "port",
    "title": "DOSBox",
    "needs": "DOS games, each in a folder in pandory/dosbox/games",
+   "section": "Emulators",
    "version": 2026121801,
    "main": "pandory/dosbox/dosbox",
    "main_sha": "2801724f23cb30edfe5bab9c9b1a3163029218d33943e66e02ded946f5f83a88",
    "room": 2097152,
-   "url": "https://github.com/Poligraf/dosbox-pandorydx/releases/download/pandorydx-20261218/dosbox.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/dosbox-2026121801/dosbox.zip",
    "sha256": "9c5c53cb31d2235694210c574f890c93813d430aec13381c3c8cf60ad399eb2f",
    "size": 860254,
    "known": {
@@ -120,11 +244,12 @@
    "kind": "port",
    "title": "FCEUX (NES)",
    "needs": "NES games in roms_fc",
+   "section": "Emulators",
    "version": 2026121701,
    "main": "pandory/fceux/fceux",
    "main_sha": "38ba9d9fe0576cccfd6febb559c5969e78c22e705db327ecbd7031bb2a1aa2a3",
    "room": 1081344,
-   "url": "https://github.com/Poligraf/fceux/releases/download/pandorydx-20261217/fceux.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/fceux-2026121701/fceux.zip",
    "sha256": "3b837f0dfea774bc72d293fa4a988f675bb94dd4ae8f2a9c0a6656ec36f75ab7",
    "size": 458076,
    "known": {
@@ -133,23 +258,42 @@
    "settings": {}
   },
   {
-   "id": "hypseus",
+   "id": "cgenius",
    "kind": "port",
-   "title": "Hypseus Singe (laserdisc games)",
-   "needs": "laserdisc games, see pandory/hypseus/README.txt",
-   "version": 2026121501,
-   "main": "pandory/hypseus/hypseus",
-   "main_sha": "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6",
-   "room": 20152320,
-   "url": "https://github.com/Poligraf/hypseus-singe-2.12.1/releases/download/pandorydx-20261215/hypseus.zip",
-   "sha256": "2f45b176cd8014ec152189dd19af2aa7fa597874b1b74e9a36fa6e1b6117b421",
-   "size": 10032122,
+   "title": "Commander Genius (Commander Keen)",
+   "needs": "Commander Keen game files, see pandory/cgenius/README.txt",
+   "section": "Games and game engines",
+   "version": 2026122501,
+   "main": "pandory/cgenius/CGeniusExe",
+   "main_sha": "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192",
+   "room": 6520832,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/cgenius-2026122501/cgenius.zip",
+   "sha256": "afc64ad9d97142852177ed6ba47b338b1d819e1ab60d490d7071c99512441f42",
+   "size": 1670705,
    "known": {
-    "8925c6837998d611bcdf5daa9dfee01435faf2bd177d14d7c1f92009e54a85a6": 2026121501
+    "144d2a9730f26b8007cb046431312f0ebc02479e022cbe1d2ad767468c54c192": 2026122501
+   },
+   "settings": {}
+  },
+  {
+   "id": "fs2open",
+   "kind": "port",
+   "title": "FreeSpace 2 Open",
+   "needs": "a USB keyboard and a USB mouse, and all .vp files of FreeSpace 2 in pandory/fs2open",
+   "section": "Games and game engines",
+   "version": 2026122501,
+   "main": "pandory/fs2open/fs2_open",
+   "main_sha": "9c44ce1135c7ae4e9501e647b984317a870e8b1ce518706900e6db9af7e81f3b",
+   "room": 8650752,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/fs2open-2026122501/fs2open.zip",
+   "sha256": "3601c40f34bbe86ec837267c1bad71e9bacdb002b11a49ad974941054f348321",
+   "size": 4118739,
+   "known": {
+    "9c44ce1135c7ae4e9501e647b984317a870e8b1ce518706900e6db9af7e81f3b": 2026122501
    },
    "settings": {
-    "pandory/hypseus/hypinput.ini": [
-     "05bfab9541da2668c3c329c6272cd96e00c13db8f0a206b550df788cc676350a"
+    "pandory/fs2open/alsoft.conf": [
+     "de70a7b6882641d621a2470f49c5eeb0c0c2561e08baa66abf8cfb03639f1179"
     ]
    }
   },
@@ -158,11 +302,12 @@
    "kind": "port",
    "title": "International Superstar Soccer Deluxe",
    "needs": "your ROM, see pandory/issd/README.txt",
+   "section": "Games and game engines",
    "version": 2026121601,
    "main": "pandory/issd/ISSDNative",
    "main_sha": "a642962a05afd4cd788ba6d54390edcc8a892f608314371212214434e2e794a9",
    "room": 12845056,
-   "url": "https://github.com/Poligraf/issd-native/releases/download/pandorydx-20261216/issd.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/issd-2026121601/issd.zip",
    "sha256": "cb153b914bcb54362422e031699c157eb10d672fd37a0f307cfd94306a495de7",
    "size": 4582558,
    "known": {
@@ -175,11 +320,12 @@
    "kind": "port",
    "title": "Jazz Jackrabbit 2",
    "needs": "the original game's files in pandory/jazz2/Source",
+   "section": "Games and game engines",
    "version": 2026122101,
    "main": "pandory/jazz2/jazz2",
    "main_sha": "e1ba0943c9545477b5ad66a27c30f03f026d73829907adc102d445f9366a2c2a",
    "room": 48922624,
-   "url": "https://github.com/Poligraf/jazz2-native/releases/download/pandorydx-20261221/jazz2.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/jazz2-2026122101/jazz2.zip",
    "sha256": "847c4710701a97eb1978c01f0451428a3887f9aa845687e4ed064a7afab1ee51",
    "size": 9451554,
    "known": {
@@ -192,32 +338,16 @@
    }
   },
   {
-   "id": "mvc2",
-   "kind": "port",
-   "title": "Marvel vs. Capcom 2",
-   "needs": "your game files, see pandory/mvc2/README.txt",
-   "version": 2026122802,
-   "main": "pandory/mvc2/mvc2",
-   "main_sha": "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac",
-   "room": 5406720,
-   "url": "https://github.com/Poligraf/mvc2-naomi-dc/releases/download/pandorydx-20261228-2/mvc2.zip",
-   "sha256": "ee1ad0530a1db7d0d80fb6405d2f368b911265c1ea7d6678a6487ea509757f08",
-   "size": 2870068,
-   "known": {
-    "e6130638f4eab3b3a6f3a1e5c9aae5a8414511209d777818e52a61f5892cc1ac": 2026122802
-   },
-   "settings": {}
-  },
-  {
    "id": "nhl94",
    "kind": "port",
    "title": "NHL '94",
    "needs": "your cartridge ROM, see pandory/nhl94/README.txt",
+   "section": "Games and game engines",
    "version": 2026122201,
    "main": "pandory/nhl94/nhl94",
    "main_sha": "6e2822647e7c4a968eabddd34aad9b1babbf87097b68da31df3f51ddd4f21430",
    "room": 1933312,
-   "url": "https://github.com/Poligraf/ninety-four/releases/download/pandorydx-20261222/nhl94.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/nhl94-2026122201/nhl94.zip",
    "sha256": "001ba2d312662e6defc8cd911504ba01877e80c9bb8eeb1a7588e064875aba49",
    "size": 846461,
    "known": {
@@ -230,11 +360,12 @@
    "kind": "port",
    "title": "OpenClaw (Captain Claw)",
    "needs": "CLAW.REZ from your own CD in pandory/openclaw",
+   "section": "Games and game engines",
    "version": 2026122501,
    "main": "pandory/openclaw/openclaw",
    "main_sha": "b25441f1715d3fb464a68f285d23eb7e71367254f4214c533731f3d0e6743a60",
    "room": 21987328,
-   "url": "https://github.com/Poligraf/OpenClaw/releases/download/pandorydx-20261225/openclaw.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/openclaw-2026122501/openclaw.zip",
    "sha256": "34286be0e051613973b9b015f33aad32dc00052789ee830f82dd79e2c0426e47",
    "size": 7336075,
    "known": {
@@ -253,11 +384,12 @@
    "kind": "port",
    "title": "OpenJazz (Jazz Jackrabbit)",
    "needs": "the original game's files in pandory/openjazz/data",
+   "section": "Games and game engines",
    "version": 2026122203,
    "main": "pandory/openjazz/OpenJazz",
    "main_sha": "7250f0797def121e85969b34c2dc883bd761891bdf87cfba2b72ddd40db106f1",
    "room": 622592,
-   "url": "https://github.com/Poligraf/openjazz/releases/download/pandorydx-20261222-3/openjazz.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/openjazz-2026122203/openjazz.zip",
    "sha256": "e48ac39a5e0c970081de9969afbc5bf3112df6900e9b1cce07df9fe101a7549a",
    "size": 188882,
    "known": {
@@ -272,11 +404,12 @@
    "kind": "port",
    "title": "OpenTyrian",
    "needs": "",
+   "section": "Games and game engines",
    "version": 2026122201,
    "main": "pandory/opentyrian/opentyrian",
    "main_sha": "68161849231e163702f1a959b0a0d89721c6d7225775aca3017e28cb5fbac046",
    "room": 16187392,
-   "url": "https://github.com/Poligraf/opentyrian/releases/download/pandorydx-20261222/opentyrian.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/opentyrian-2026122201/opentyrian.zip",
    "sha256": "909185660467665b0a44d7dbb729ea0950eb253a83da5a28d8ac8637518a576b",
    "size": 4581799,
    "known": {
@@ -289,32 +422,16 @@
    }
   },
   {
-   "id": "outrunners",
-   "kind": "port",
-   "title": "OutRunners",
-   "needs": "orunners.zip in pandory/outrunners",
-   "version": 2026122201,
-   "main": "pandory/outrunners/OutRunners",
-   "main_sha": "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e",
-   "room": 1474560,
-   "url": "https://github.com/Poligraf/outrunners-port/releases/download/pandorydx-20261222/outrunners.zip",
-   "sha256": "5aeafd1971ab3f32d14fdedae4d3dbbb2aa8f8726a1acaa9d3e216b9d44e5533",
-   "size": 335408,
-   "known": {
-    "1e858c5927ee0f57846374105b738343ecdedfb68ebcf54d0969e0ce4d5e657e": 2026122201
-   },
-   "settings": {}
-  },
-  {
    "id": "sdlpop",
    "kind": "port",
    "title": "Prince of Persia (SDLPoP)",
    "needs": "",
+   "section": "Games and game engines",
    "version": 2026121504,
    "main": "pandory/sdlpop/prince",
    "main_sha": "4b9df6fdfdde8c8b3b4702f070edb5a26e95b406750f3503ce0c6d87605ba844",
    "room": 68714496,
-   "url": "https://github.com/Poligraf/SDLPoP/releases/download/pandorydx-20261215-4/sdlpop.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/sdlpop-2026121504/sdlpop.zip",
    "sha256": "d330b00459817bb859c8ee080a564922dfd3bf4f65eaf431577c01ba26fe5b91",
    "size": 798054,
    "known": {
@@ -338,66 +455,16 @@
    }
   },
   {
-   "id": "sfiii",
-   "kind": "port",
-   "title": "Street Fighter III",
-   "needs": "sfiiin.zip in pandory/sfiii/roms",
-   "version": 2026122601,
-   "main": "pandory/sfiii/sfiii",
-   "main_sha": "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8",
-   "room": 5734400,
-   "url": "https://github.com/Poligraf/sfIII-cps3-port/releases/download/pandorydx-20261226/sfiii.zip",
-   "sha256": "a5ac4d0c6e4105d32504298c5abadc35fb941e4aa118ca4acbad4b5ec1085391",
-   "size": 1428151,
-   "known": {
-    "f218ca02bdde47abd0f22ccc7020cd591d5f802f6a92cf24ec8fcaaa0d3f66f8": 2026122601
-   },
-   "settings": {}
-  },
-  {
-   "id": "simpsons",
-   "kind": "port",
-   "title": "The Simpsons",
-   "needs": "simpsons.zip in pandory/simpsons",
-   "version": 2026121601,
-   "main": "pandory/simpsons/Simpsons",
-   "main_sha": "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe",
-   "room": 4849664,
-   "url": "https://github.com/Poligraf/simpsons-port/releases/download/pandorydx-20261216/simpsons.zip",
-   "sha256": "afe7f759953227b59ac57fd30bd2722f383462212cb32ecfc5fe913ace402e2e",
-   "size": 1752061,
-   "known": {
-    "330fd6fb8ca0f24370892789bdc26fed6a673106009138dd5a43f602cb2ca2fe": 2026121601
-   },
-   "settings": {}
-  },
-  {
-   "id": "tmnt",
-   "kind": "port",
-   "title": "Teenage Mutant Ninja Turtles",
-   "needs": "the arcade ROMs, see pandory/tmnt/README.txt",
-   "version": 2026121602,
-   "main": "pandory/tmnt/TMNT",
-   "main_sha": "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9",
-   "room": 4358144,
-   "url": "https://github.com/Poligraf/tmnt-port/releases/download/pandorydx-20261216-2/tmnt.zip",
-   "sha256": "6185bb90b4c72e1331e03923100becedbf70ad5cc85d7843e9277731f162de02",
-   "size": 1269414,
-   "known": {
-    "39ef54cb79db62d61c3a9450daecb52882dd3fbec433baa7d641e4cd95d64eb9": 2026121602
-   },
-   "settings": {}
-  },
-  {
    "id": "vulture",
    "kind": "port",
    "title": "Vulture (NetHack)",
    "needs": "",
+   "section": "Games and game engines",
    "version": 2026122501,
    "main": "pandory/vulture/vulture-nethack",
    "main_sha": "530f87b33d91ffbda02c4cd1a6a415ad763cfd4679d6364ab4a4c21986b099ef",
    "room": 203882496,
-   "url": "https://github.com/Poligraf/vulture-pandorydx/releases/download/pandorydx-20261225/vulture.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/vulture-2026122501/vulture.zip",
    "sha256": "cad7a4d2f77c6d1049688bab96012fcaa8ce7c033b9bfeda3541ac52c6c0acd6",
    "size": 43686516,
    "known": {
@@ -420,11 +487,12 @@
    "kind": "port",
    "title": "EmulationStation, the menu",
    "needs": "",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026122801,
    "main": "pandory/es/es",
    "main_sha": "14c5e80c7f237d90366082143546e79f28086344315aa977027629a7d9c1501e",
    "room": 139198464,
-   "url": "https://github.com/Poligraf/es-pandorydx/releases/download/es-pandorydx-20261228-v77/es-pandory-77.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2026122801/es-pandory-77.zip",
    "sha256": "0cec21477a7a2ac5ccea5825aeb3746c0d6895946c30577c5db6cbc87d01cb86",
    "size": 49590213,
    "for": "pandory",
@@ -479,11 +547,12 @@
    "kind": "port",
    "title": "RetroArch",
    "needs": "",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026122901,
    "main": "pandory/retroarch/retroarch",
    "main_sha": "a7fdd5d2144ddac51d566ad4a136c19f9267f018751d3a69026ed57002b980db",
    "room": 447021056,
-   "url": "https://github.com/Poligraf/retroarch-pandorydx-builder/releases/download/retroarch-pandorydx-20261229/retroarch.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-retroarch-2026122901/retroarch.zip",
    "sha256": "36454789696f361465d5b709e81b156f3111f8d7eeae99f1b4009891eda5023f",
    "size": 151349267,
    "for": "pandory",
@@ -497,33 +566,80 @@
     "pandory/retroarch/layouts/snes9x.cfg": [
      "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
     ],
+    "pandory/retroarch/retroarch.layout.cfg": [
+     "1f3092aae5fc340d844496508a67b3610a0f0669fcb9b1270876b5247d654c55"
+    ],
     "pandory/retroarch/retroarch.overrides.cfg": [
      "55d42e286d2803f20c7272bcdd72a54f6b0a00ba9b611fc50c1156bd80c0f128",
-     "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a",
      "7823b6e95ca9207663a76d8e0a3f342abe4b884cd370784e7434a0ffd7a09290",
-     "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4"
+     "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4",
+     "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a"
     ],
     "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
      "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
     ],
     "pandory/retroarch/userdata/retroarch/autoconfig/pdxkbd/Pandory DX Keyboard.cfg": [
      "7c566aa3effe1a524fcade743bcd583bddd7806b79ffe6d20228a1ac44b3cfa6"
+    ]
+   },
+   "instead": "pandory-retroarch-crt",
+   "drop": [
+    "pandory/retroarch/debug",
+    "pandory/retroarch/debug_run.sh",
+    "roms_pandory/scripts/crt_report.sh"
+   ]
+  },
+  {
+   "id": "pandory-retroarch-crt",
+   "kind": "port",
+   "title": "RetroArch for CRT TVs (ALPHA, not tested on a real CRT)",
+   "needs": "a CRT TV or 15 kHz monitor: never use it on a computer monitor. Set the box to 384x224 first",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
+   "version": 2026122901,
+   "main": "pandory/retroarch/retroarch",
+   "main_sha": "484f6de7402c171e47adfbcc673b141f32db00d7cc87041b433523f02a3fe985",
+   "room": 447184896,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-retroarch-crt-2026122901/retroarch-crt.zip",
+   "sha256": "a52722b895044ff1bc5929c3029656ed28fcf29e41a8d03c082d263ce804f811",
+   "size": 151359957,
+   "for": "pandory",
+   "known": {
+    "484f6de7402c171e47adfbcc673b141f32db00d7cc87041b433523f02a3fe985": 2026122802
+   },
+   "settings": {
+    "pandory/retroarch/layouts/snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
     ],
     "pandory/retroarch/retroarch.layout.cfg": [
      "1f3092aae5fc340d844496508a67b3610a0f0669fcb9b1270876b5247d654c55"
+    ],
+    "pandory/retroarch/retroarch.overrides.cfg": [
+     "55d42e286d2803f20c7272bcdd72a54f6b0a00ba9b611fc50c1156bd80c0f128",
+     "7823b6e95ca9207663a76d8e0a3f342abe4b884cd370784e7434a0ffd7a09290",
+     "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4",
+     "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a"
+    ],
+    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
+    ],
+    "pandory/retroarch/userdata/retroarch/autoconfig/pdxkbd/Pandory DX Keyboard.cfg": [
+     "7c566aa3effe1a524fcade743bcd583bddd7806b79ffe6d20228a1ac44b3cfa6"
     ]
-   }
+   },
+   "instead": "pandory-retroarch",
+   "drop": []
   },
   {
    "id": "pandory-mame",
    "kind": "port",
    "title": "MAME 2010",
    "needs": "MAME 0.139 games in roms/mame2010",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026122801,
    "main": "pandory/mame/mame",
    "main_sha": "636f92c40ca02a849b8e3a1e62ce86866e28518794d522ddb223b0b0ec9c10ae",
    "room": 31817728,
-   "url": "https://github.com/Poligraf/mame/releases/download/pandorydx-20261228/mame.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mame-2026122801/mame.zip",
    "sha256": "578c8fcf60156b6401cd52fc9d7ee997d52cd7260eb8822fa1f732de5008b6b7",
    "size": 12067385,
    "for": "pandory",
@@ -542,15 +658,54 @@
    }
   },
   {
+   "id": "pandory-openbor6297",
+   "kind": "port",
+   "title": "OpenBOR 6297",
+   "needs": "paks in pandory/openbor/Paks",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
+   "version": 2026121501,
+   "main": "pandory/openbor/OpenBOR",
+   "main_sha": "61a25a309b3ef34a92207ae98c2055297cf918902dcb2b693ac8d81833a9aff3",
+   "room": 4030464,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6297-2026121501/openbor6297.zip",
+   "sha256": "77a3d5cf4e386663971f1a38ed8a10aa883329680fd3ef9054b6c264b29da16b",
+   "size": 1934890,
+   "for": "pandory",
+   "known": {
+    "61a25a309b3ef34a92207ae98c2055297cf918902dcb2b693ac8d81833a9aff3": 2026121501
+   },
+   "settings": {}
+  },
+  {
+   "id": "pandory-openbor6391",
+   "kind": "port",
+   "title": "OpenBOR 6391",
+   "needs": "paks in pandory/openbor/openbor-6391/Paks",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
+   "version": 2026121501,
+   "main": "pandory/openbor/openbor-6391/OpenBOR",
+   "main_sha": "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c",
+   "room": 4423680,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6391-2026121501/openbor-6391.zip",
+   "sha256": "96877f8dec9726532d45af2e1ce0bf6eeabde0dcad090870b931a65245f1364c",
+   "size": 2074046,
+   "for": "pandory",
+   "known": {
+    "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c": 2026121501
+   },
+   "settings": {}
+  },
+  {
    "id": "pandory-geolith",
    "kind": "port",
    "title": "Geolith (Neo Geo)",
    "needs": "Neo Geo games as .neo files, see pandory/geolith/README.txt",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026122501,
    "main": "pandory/geolith/geolith",
    "main_sha": "a4a7977c36a3a2791aa8917349f999801b22a41ff7c8cc94e0a758da0016d6f2",
    "room": 1081344,
-   "url": "https://github.com/Poligraf/geolith-pandorydx/releases/download/pandorydx-20261225/geolith.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-geolith-2026122501/geolith.zip",
    "sha256": "6dcca7efaf592678d19615fd7bd9d0df223d5c773990d9b52afe0ec7c05dbf74",
    "size": 386107,
    "for": "pandory",
@@ -564,11 +719,12 @@
    "kind": "port",
    "title": "Nestopia (NES)",
    "needs": "NES games in roms_fc",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026122102,
    "main": "pandory/nestopia/nestopia",
    "main_sha": "f5657952e1b496ca6f099e9545ed5b0cd6aa4da3b08bd4ccc0d91c93fd9b675d",
    "room": 2260992,
-   "url": "https://github.com/Poligraf/nestopia-pandorydx/releases/download/pandorydx-20261221-2/nestopia.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-nestopia-2026122102/nestopia.zip",
    "sha256": "2080b5d8a2ff0d5ddccb5b37965ceffe9cb05092981f8b7892b1188fee4f3460",
    "size": 612519,
    "for": "pandory",
@@ -582,11 +738,12 @@
    "kind": "port",
    "title": "Snes9x (SNES)",
    "needs": "SNES games in roms_sfc",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026121601,
    "main": "pandory/snes9x/snes9x",
    "main_sha": "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57",
    "room": 2195456,
-   "url": "https://github.com/Poligraf/snes9x/releases/download/pandorydx-20261216/snes9x.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-snes9x-2026121601/snes9x.zip",
    "sha256": "864be45968f7e460ee69ca4bf67a0f4f82dcbf60d513bf6f313f4e87a698786e",
    "size": 859753,
    "for": "pandory",
@@ -600,11 +757,12 @@
    "kind": "port",
    "title": "Genesis Plus GX (Mega Drive)",
    "needs": "Mega Drive games in roms_md",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026121701,
    "main": "pandory/genesis/genesis_plus_gx",
    "main_sha": "cfa71ecfaf73827a21fe8c5b3d8e00be36fa0e0495611d9eb5381cbe276da7c6",
    "room": 2326528,
-   "url": "https://github.com/Poligraf/Genesis-Plus-GX/releases/download/pandorydx-20261217/genesis.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-genesis-2026121701/genesis.zip",
    "sha256": "4f19f6935dd41143e53f4b9c30bc3c7a20c9a1b730fcd5009574fa4a8569bd38",
    "size": 571673,
    "for": "pandory",
@@ -618,11 +776,12 @@
    "kind": "port",
    "title": "VICE (C64)",
    "needs": "C64 games, see pandory/vice/README.txt",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
    "version": 2026121601,
    "main": "pandory/vice/x64sc",
    "main_sha": "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9",
    "room": 19824640,
-   "url": "https://github.com/Poligraf/vice-3.10-pandorydx/releases/download/pandorydx-20261216/vice_c64.zip",
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-vice-2026121601/vice_c64.zip",
    "sha256": "26ef955964e643860f1f3684f9c47d28824edfa93d6459b7cfc98fdd9a31d3a6",
    "size": 2161656,
    "for": "pandory",
@@ -630,6 +789,33 @@
     "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9": 2026121601
    },
    "settings": {}
+  },
+  {
+   "id": "pandory-mpv",
+   "kind": "port",
+   "title": "mpv (videos and music)",
+   "needs": "your videos and music",
+   "section": "For cards that run Pandory: menu, RetroArch, emulators",
+   "version": 2026121601,
+   "main": "pandory/mpv/mpv",
+   "main_sha": "34174c5ede390700fcd61df8bdba7b2d7b4cf743f8d7256f35886b9a9c97694f",
+   "room": 97124352,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mpv-2026121601/mpv.zip",
+   "sha256": "32a6b624e14813f5711cbff367a398beb642aeeadff305ac248559539fcf4c60",
+   "size": 40537426,
+   "for": "pandory",
+   "known": {
+    "34174c5ede390700fcd61df8bdba7b2d7b4cf743f8d7256f35886b9a9c97694f": 2026121601,
+    "dde2a88def0b2a28bf30bdb94e57e3442ddd12430e8877a7950866743b8c7a69": 2026102701
+   },
+   "settings": {
+    "pandory/mpv/conf/input.conf": [
+     "a74d74145e79b03f5072e1488bc7fc2a390c670a7b0636ed15e742823d789222"
+    ],
+    "pandory/mpv/conf/mpv.conf": [
+     "eb217c625496df7e945de7b47e7790e478ce77c28f2b6cd1f0059a2fd3fc021a"
+    ]
+   }
   }
  ]
 }
