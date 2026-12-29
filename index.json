@@ -463,6 +463,24 @@
    }
   },
   {
+   "id": "spaghettikart",
+   "kind": "port",
+   "title": "SpaghettiKart (Mario Kart 64)",
+   "needs": "mk64.o2r in pandory/spaghettikart: SpaghettiKart 1.0.0 on a PC makes it from your own US ROM, see README.txt there",
+   "section": "Games and game engines",
+   "version": 2026122901,
+   "main": "pandory/spaghettikart/Spaghettify",
+   "main_sha": "690d52b86e0960e7b047d243e08303667d818d92619ed678fcba466d52f0e251",
+   "room": 13303808,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/spaghettikart-2026122901/spaghettikart.zip",
+   "sha256": "3581cd1b104644583bd9bfac6daeb3deaa838419f8368b66a1e3eb6941415fbe",
+   "size": 6939629,
+   "known": {
+    "690d52b86e0960e7b047d243e08303667d818d92619ed678fcba466d52f0e251": 2026122901
+   },
+   "settings": {}
+  },
+  {
    "id": "vulture",
    "kind": "port",
    "title": "Vulture (NetHack)",
