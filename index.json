@@ -481,6 +481,24 @@
    "settings": {}
   },
   {
+   "id": "ssb64",
+   "kind": "port",
+   "title": "Super Smash Bros. (Nintendo 64)",
+   "needs": "your own US ROM as rom.z64 (not zipped) in pandory/ssb64, see README.txt there",
+   "section": "Games and game engines",
+   "version": 2026123001,
+   "main": "pandory/ssb64/SmashBros",
+   "main_sha": "e6254ee5dc786a06431782cc7d2877c32dbb30b62910b31bc1c826688a7a9276",
+   "room": 1933312,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/ssb64-2026123001/ssb64.zip",
+   "sha256": "16330a501a7ddb4a33242d67045a4974bc03f8df35dba828be5dbcd5587c07be",
+   "size": 957635,
+   "known": {
+    "e6254ee5dc786a06431782cc7d2877c32dbb30b62910b31bc1c826688a7a9276": 2026123001
+   },
+   "settings": {}
+  },
+  {
    "id": "vulture",
    "kind": "port",
    "title": "Vulture (NetHack)",
