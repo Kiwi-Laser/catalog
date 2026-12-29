@@ -1,5 +1,13 @@
 {
  "format": 1,
+ "app": {
+  "version": 20261230,
+  "home": 20261229,
+  "news": "more boxes are known, and a button to report problems",
+  "url": "files/app-20261230.zip",
+  "sha256": "c6bc8948b640dfd76cd158494fc958a19a5c241eb77dff632c4371812c4de9d3",
+  "size": 1661362
+ },
  "installer": {
   "version": 20261229,
   "url": "https://github.com/Kiwi-Laser/installer/releases"
@@ -575,11 +583,11 @@
      "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4",
      "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a"
     ],
-    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
-     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
-    ],
     "pandory/retroarch/userdata/retroarch/autoconfig/pdxkbd/Pandory DX Keyboard.cfg": [
      "7c566aa3effe1a524fcade743bcd583bddd7806b79ffe6d20228a1ac44b3cfa6"
+    ],
+    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
     ]
    },
    "instead": "pandory-retroarch-crt",
@@ -619,11 +627,11 @@
      "895ce41539070ac0cf2f143569b0f1614f79700c5cde760fd500340cab7d5ef4",
      "f386c29b20a6bcb0f0397fce1cde79aa978452645dba0af5de63663aa25a984a"
     ],
-    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
-     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
-    ],
     "pandory/retroarch/userdata/retroarch/autoconfig/pdxkbd/Pandory DX Keyboard.cfg": [
      "7c566aa3effe1a524fcade743bcd583bddd7806b79ffe6d20228a1ac44b3cfa6"
+    ],
+    "pandory/retroarch/userdata/retroarch/config/Snes9x/Snes9x.cfg": [
+     "b443aef950e2692796fea8dcb411582a8f9cf27f70b0e8ee7f13ae8c6994b1d7"
     ]
    },
    "instead": "pandory-retroarch",
@@ -816,6 +824,24 @@
      "eb217c625496df7e945de7b47e7790e478ce77c28f2b6cd1f0059a2fd3fc021a"
     ]
    }
+  },
+  {
+   "id": "start",
+   "kind": "part",
+   "title": "Kiwilaser start-up",
+   "main": "kiwilaser/kiwilaser",
+   "room": 1589293,
+   "version": 2026122901,
+   "main_sha": "e150f882883a21ee50a66fbf14220355d7fe7f3768c7dae5ffd8929d8e565605",
+   "known": {
+    "b3a962ca0ebd37fa97e4094b6cdfcdc61ce659d162c66de093a72065798cbf2c": 2026122701,
+    "e150f882883a21ee50a66fbf14220355d7fe7f3768c7dae5ffd8929d8e565605": 2026122901
+   },
+   "settings": {},
+   "url": "files/start-2026122901.zip",
+   "sha256": "ec53f58a0855d861e6b24a00b769a31dbc4117444e13468e58e104617844a1b2",
+   "size": 761309,
+   "for": "any"
   }
  ]
 }
