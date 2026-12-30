@@ -818,15 +818,16 @@
    "title": "Snes9x (SNES)",
    "needs": "SNES games in roms_sfc",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026121601,
+   "version": 2026123001,
    "main": "pandory/snes9x/snes9x",
-   "main_sha": "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57",
-   "room": 2195456,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-snes9x-2026121601/snes9x.zip",
-   "sha256": "864be45968f7e460ee69ca4bf67a0f4f82dcbf60d513bf6f313f4e87a698786e",
-   "size": 859753,
+   "main_sha": "e35223677c66fea235874e8cb345fd21162af56379514a570813f4dcd0745410",
+   "room": 2129920,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-snes9x-2026123001/snes9x.zip",
+   "sha256": "698f241bae02cdb599c30a677cd925cba035a5fae4377648711ae4befa9e8844",
+   "size": 893487,
    "for": "pandory",
    "known": {
+    "e35223677c66fea235874e8cb345fd21162af56379514a570813f4dcd0745410": 2026123001,
     "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57": 2026121601
    },
    "settings": {}
