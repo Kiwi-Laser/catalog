@@ -934,6 +934,24 @@
    "for": "any"
   },
   {
+   "id": "snes9x",
+   "kind": "part",
+   "title": "Snes9x (SNES)",
+   "main": "kiwilaser/snes9x/snes9x",
+   "room": 1901884,
+   "version": 2026123001,
+   "main_sha": "5d6068c6f04e057240f13a02cab2ce2e28b96b533f574a356d531cf96b8c5e7a",
+   "known": {
+    "580ced89761e89cf85c9995724b91ffd89572da38f7bc06899680bd206fcd2b4": 2026122701,
+    "5d6068c6f04e057240f13a02cab2ce2e28b96b533f574a356d531cf96b8c5e7a": 2026123001
+   },
+   "settings": {},
+   "url": "files/snes9x-2026123001.zip",
+   "sha256": "bdd996e891699d4164d20b3f449922b2cec2797be97520d5b479301a9afb0ea7",
+   "size": 893630,
+   "for": "any"
+  },
+  {
    "id": "vice",
    "kind": "part",
    "title": "VICE (C64)",
