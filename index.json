@@ -44,6 +44,22 @@
    "url": "files/ultracombo-20261231.tar.gz",
    "sha256": "6c2a913b979d8e6286d4c7de7fb68e6ee73acd223df7a54faa8ff08bb292ec64",
    "size": 1564063
+  },
+  {
+   "id": "nbajam-recomp",
+   "type": "builder",
+   "title": "NBA Jam and Hangtime",
+   "tools": [
+    "cps2-sdk-1"
+   ],
+   "games": 20261230,
+   "needs": "MAME's nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip",
+   "about": "Midway's basketball games: NBA Jam, Tournament Edition, Hangtime and Maximum Hangtime",
+   "source": "[NBA JAM Recompiled](https://github.com/Poligraf/NBA-JAM---Recompiled/tree/pandorydx), BSD-3-Clause",
+   "version": 20261230,
+   "url": "files/nbajam-recomp-20261230.tar.gz",
+   "sha256": "b8baa63cc30a3c0e837a57623cfc91c2e249201ec5400ec1123aa9c4539d798f",
+   "size": 1247407
   }
  ],
  "packages": [
@@ -115,14 +131,15 @@
    "title": "NBA Jam",
    "needs": "nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip in pandory/nbajam/roms",
    "section": "Arcade",
-   "version": 2026122201,
+   "version": 2026123001,
    "main": "pandory/nbajam/NBAJamRecomp",
-   "main_sha": "1410f1f9a84c6c795ad7dd33f1fa71b588d0bbbf0d4723758b82a48ac6e59416",
-   "room": 2359296,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/nbajam-2026122201/nbajam.zip",
-   "sha256": "b09cacb2ea02ffe8a0a1e7eb4f56e82b7a35c0b3b203404f55d080b87e6cb9fb",
-   "size": 843004,
+   "main_sha": "8836d71609677e92cf21192cf7121609e1aa838d732afebfb03b620a542d801e",
+   "room": 2392064,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/nbajam-2026123001/nbajam.zip",
+   "sha256": "00603199ceb014a0a01f126865490b25f59a8489f0c8253b5ed1fe04aaf784e8",
+   "size": 858147,
    "known": {
+    "8836d71609677e92cf21192cf7121609e1aa838d732afebfb03b620a542d801e": 2026123001,
     "1410f1f9a84c6c795ad7dd33f1fa71b588d0bbbf0d4723758b82a48ac6e59416": 2026122201
    },
    "settings": {}

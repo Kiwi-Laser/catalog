@@ -22,7 +22,7 @@ No commercial games are included. "What you add" says which files of your own a 
 | **CannonBall (OutRun)** | Enhanced OutRun engine | OutRun ROMs, see pandory/cannonball/README.txt | 2026-12-17 | [cannonball.zip](https://github.com/Kiwi-Laser/catalog/releases/download/cannonball-2026121701/cannonball.zip) | [source](https://github.com/Poligraf/cannonball/tree/pandorydx-20261217) |
 | **Hypseus Singe (laserdisc games)** | LaserDisc games (Daphne and Singe) | laserdisc games, see pandory/hypseus/README.txt | 2026-12-15 | [hypseus.zip](https://github.com/Kiwi-Laser/catalog/releases/download/hypseus-2026121501/hypseus.zip) | [source](https://github.com/Poligraf/hypseus-singe-2.12.1/tree/pandorydx-20261215) |
 | **Marvel vs. Capcom 2** | Native port, the arcade game and the Dreamcast version | your game files, see pandory/mvc2/README.txt | 2026-12-28 (2) | [mvc2.zip](https://github.com/Kiwi-Laser/catalog/releases/download/mvc2-2026122802/mvc2.zip) | [source](https://github.com/Poligraf/mvc2-naomi-dc/tree/pandorydx-20261228-2) |
-| **NBA Jam** | NBA Jam, Tournament Edition and Hangtime; not at full speed yet | nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip in pandory/nbajam/roms | 2026-12-22 | [nbajam.zip](https://github.com/Kiwi-Laser/catalog/releases/download/nbajam-2026122201/nbajam.zip) | [source](https://github.com/Poligraf/NBA-JAM---Recompiled/tree/pandorydx-20261222) |
+| **NBA Jam** | NBA Jam, Tournament Edition and Hangtime; NBA Jam at full speed since the version of 2026-12-30 | nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip in pandory/nbajam/roms | 2026-12-30 | [nbajam.zip](https://github.com/Kiwi-Laser/catalog/releases/download/nbajam-2026123001/nbajam.zip) | [source](https://github.com/Poligraf/NBA-JAM---Recompiled/tree/pandorydx-20261230) |
 | **OutRunners** | Native port of the Sega arcade game | orunners.zip in pandory/outrunners | 2026-12-22 | [outrunners.zip](https://github.com/Kiwi-Laser/catalog/releases/download/outrunners-2026122201/outrunners.zip) | [source](https://github.com/Poligraf/outrunners-port/tree/pandorydx-20261222) |
 | **Street Fighter III** | New Generation, native port of the arcade program | sfiiin.zip in pandory/sfiii/roms | 2026-12-26 | [sfiii.zip](https://github.com/Kiwi-Laser/catalog/releases/download/sfiii-2026122601/sfiii.zip) | [source](https://github.com/Poligraf/sfIII-cps3-port/tree/pandorydx-20261226) |
 | **Teenage Mutant Ninja Turtles** | The arcade game and the console version | the arcade ROMs, see pandory/tmnt/README.txt | 2026-12-16 (2) | [tmnt.zip](https://github.com/Kiwi-Laser/catalog/releases/download/tmnt-2026121602/tmnt.zip) | [source](https://github.com/Poligraf/tmnt-port/tree/pandorydx-20261216-2) |
@@ -61,12 +61,13 @@ choose **Store** and mark them. On Windows this needs WSL, Microsoft's Linux par
 [what Windows will ask, and why](https://github.com/Kiwi-Laser/installer#what-windows-will-ask-you-and-why). Ports need nothing of the kind.
 
 Measured on a Pandora Saga DX 5000: Killer Instinct 1 and 2 at 59.5 fps on all 24 stages with frameskip off, and 16 of the 96 Capcom games at 59.6 fps with every picture drawn.
-The other 80 can be built, but nobody has tried them on a box yet. [More measured games](https://github.com/Kiwi-Laser#measured-speed-on-a-real-box)
+The other 80 can be built, but nobody has tried them on a box yet. NBA Jam runs at its own 54.7 fps with every picture drawn (one player); its followers can be built, but are not tried yet. [More measured games](https://github.com/Kiwi-Laser#measured-speed-on-a-real-box)
 
 | Recomp | What it is | What you add | Version | Source |
 |---|---|---|---|---|
 | **CPS-1 and CPS-2 recomps** | Capcom arcade games such as Final Fight, 96 in all | your ROM sets as zips (CPS-2 games with their .key file, as in a current MAME) | 2026-12-30 | [cps2recomp](https://github.com/Poligraf/cps2recomp), GPL-3.0 |
 | **Killer Instinct 1 and 2 (UltraCombo)** | The two arcade games | MAME's kinst.zip + kinst.chd and/or kinst2.zip + kinst2.chd | 2026-12-31 | [UltraCombo](https://github.com/Poligraf/UltraCombo), MIT |
+| **NBA Jam and Hangtime** | Midway's basketball games: NBA Jam, Tournament Edition, Hangtime and Maximum Hangtime | MAME's nbajam.zip, nbajamte.zip, nbahangt.zip or nbamht.zip | 2026-12-30 | [NBA JAM Recompiled](https://github.com/Poligraf/NBA-JAM---Recompiled/tree/pandorydx), BSD-3-Clause |
 
 ## Pandory cards
 
