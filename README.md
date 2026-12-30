@@ -27,6 +27,7 @@ No commercial games are included. "What you add" says which files of your own a 
 | **Street Fighter III** | New Generation, native port of the arcade program | sfiiin.zip in pandory/sfiii/roms | 2026-12-26 | [sfiii.zip](https://github.com/Kiwi-Laser/catalog/releases/download/sfiii-2026122601/sfiii.zip) | [source](https://github.com/Poligraf/sfIII-cps3-port/tree/pandorydx-20261226) |
 | **Teenage Mutant Ninja Turtles** | The arcade game and the console version | the arcade ROMs, see pandory/tmnt/README.txt | 2026-12-16 (2) | [tmnt.zip](https://github.com/Kiwi-Laser/catalog/releases/download/tmnt-2026121602/tmnt.zip) | [source](https://github.com/Poligraf/tmnt-port/tree/pandorydx-20261216-2) |
 | **The Simpsons** | The arcade game | simpsons.zip in pandory/simpsons | 2026-12-16 | [simpsons.zip](https://github.com/Kiwi-Laser/catalog/releases/download/simpsons-2026121601/simpsons.zip) | [source](https://github.com/Poligraf/simpsons-port/tree/pandorydx-20261216) |
+| **In the Hunt** | Native port of the Irem arcade game, imports your own ROM on first start | inthunt.zip (MAME ROM) in pandory/inthehunt, see pandory/inthehunt/README.txt | 2026-12-28 | [inthehunt.zip](https://github.com/Kiwi-Laser/catalog/releases/download/inthehunt-2026122801/inthehunt.zip) | [source](https://github.com/Poligraf/inthehunt/tree/pandorydx-20261228) |
 
 ## Emulators
 

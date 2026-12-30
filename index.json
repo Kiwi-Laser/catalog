@@ -200,6 +200,24 @@
    "settings": {}
   },
   {
+   "id": "inthehunt",
+   "kind": "port",
+   "title": "In the Hunt",
+   "needs": "inthunt.zip (MAME ROM) in pandory/inthehunt, see pandory/inthehunt/README.txt",
+   "section": "Arcade",
+   "version": 2026122801,
+   "main": "pandory/inthehunt/InTheHunt",
+   "main_sha": "ec0dce4254026b1c5da8a5263931d9e32cb532868ff5a8202c7730be6bfa79ff",
+   "room": 2162688,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/inthehunt-2026122801/inthehunt.zip",
+   "sha256": "b5a4f0875ec83e2959ca162832cc5305f8c22db08614303f2bd9db7a6260d9c6",
+   "size": 766282,
+   "known": {
+    "ec0dce4254026b1c5da8a5263931d9e32cb532868ff5a8202c7730be6bfa79ff": 2026122801
+   },
+   "settings": {}
+  },
+  {
    "id": "amiberry",
    "kind": "port",
    "title": "Amiberry (Amiga)",
