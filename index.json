@@ -301,6 +301,24 @@
    "settings": {}
   },
   {
+   "id": "reicast",
+   "kind": "port",
+   "title": "Reicast (Dreamcast)",
+   "needs": "your own Dreamcast games (.chd, .gdi or .cue) in pandory/reicast/games and your own BIOS files in pandory/reicast/data, see README.txt in pandory/reicast",
+   "section": "Emulators",
+   "version": 2026123001,
+   "main": "pandory/reicast/Reicast",
+   "main_sha": "64408f74dfd8ec16028310fa09c26133c047e0dd6bd93bb81ea6e6db1d7d7abb",
+   "room": 9502720,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/reicast-2026123001/reicast.zip",
+   "sha256": "8b339a6273e83112b0d3d52baa8e9321d68c3fd852e534988d9e2c80ed4f217f",
+   "size": 971841,
+   "known": {
+    "64408f74dfd8ec16028310fa09c26133c047e0dd6bd93bb81ea6e6db1d7d7abb": 2026123001
+   },
+   "settings": {}
+  },
+  {
    "id": "cgenius",
    "kind": "port",
    "title": "Commander Genius (Commander Keen)",
