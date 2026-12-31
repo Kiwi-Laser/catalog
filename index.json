@@ -1,15 +1,7 @@
 {
  "format": 1,
- "app": {
-  "version": 20261230,
-  "home": 20261229,
-  "news": "more boxes are known, and a button to report problems",
-  "url": "files/app-20261230.zip",
-  "sha256": "4aec845b4f128355fe44e14b38e7272af891f8cff98f4e356ab1067bf91a54e8",
-  "size": 1661589
- },
  "installer": {
-  "version": 20261229,
+  "version": 20270101,
   "url": "https://github.com/Kiwi-Laser/installer/releases"
  },
  "packs": [
@@ -934,59 +926,6 @@
      "eb217c625496df7e945de7b47e7790e478ce77c28f2b6cd1f0059a2fd3fc021a"
     ]
    }
-  },
-  {
-   "id": "start",
-   "kind": "part",
-   "title": "Kiwilaser start-up",
-   "main": "kiwilaser/kiwilaser",
-   "room": 1589293,
-   "version": 2026122901,
-   "main_sha": "e150f882883a21ee50a66fbf14220355d7fe7f3768c7dae5ffd8929d8e565605",
-   "known": {
-    "b3a962ca0ebd37fa97e4094b6cdfcdc61ce659d162c66de093a72065798cbf2c": 2026122701,
-    "e150f882883a21ee50a66fbf14220355d7fe7f3768c7dae5ffd8929d8e565605": 2026122901
-   },
-   "settings": {},
-   "url": "files/start-2026122901.zip",
-   "sha256": "ec53f58a0855d861e6b24a00b769a31dbc4117444e13468e58e104617844a1b2",
-   "size": 761309,
-   "for": "any"
-  },
-  {
-   "id": "snes9x",
-   "kind": "part",
-   "title": "Snes9x (SNES)",
-   "main": "kiwilaser/snes9x/snes9x",
-   "room": 1901884,
-   "version": 2026123001,
-   "main_sha": "5d6068c6f04e057240f13a02cab2ce2e28b96b533f574a356d531cf96b8c5e7a",
-   "known": {
-    "580ced89761e89cf85c9995724b91ffd89572da38f7bc06899680bd206fcd2b4": 2026122701,
-    "5d6068c6f04e057240f13a02cab2ce2e28b96b533f574a356d531cf96b8c5e7a": 2026123001
-   },
-   "settings": {},
-   "url": "files/snes9x-2026123001.zip",
-   "sha256": "bdd996e891699d4164d20b3f449922b2cec2797be97520d5b479301a9afb0ea7",
-   "size": 893630,
-   "for": "any"
-  },
-  {
-   "id": "vice",
-   "kind": "part",
-   "title": "VICE (C64)",
-   "main": "kiwilaser/vice/x64sc",
-   "room": 6662163,
-   "version": 2026123001,
-   "main_sha": "803b9e1fab21190aab648f055ad3ddd7af0391abb2babcb80a7959a7f8c52837",
-   "known": {
-    "803b9e1fab21190aab648f055ad3ddd7af0391abb2babcb80a7959a7f8c52837": 2026122701
-   },
-   "settings": {},
-   "url": "files/vice-2026123001.zip",
-   "sha256": "313efdedde448911cd9542369ab4cdab57d800aebce0c84654a6441eb79e3575",
-   "size": 2184300,
-   "for": "any"
   }
  ]
 }
