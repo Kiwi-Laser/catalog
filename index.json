@@ -306,16 +306,35 @@
    "title": "Reicast (Dreamcast)",
    "needs": "your own Dreamcast games (.chd, .gdi or .cue) in pandory/reicast/games and your own BIOS files in pandory/reicast/data, see README.txt in pandory/reicast",
    "section": "Emulators",
-   "version": 2026123002,
+   "version": 2027010101,
    "main": "pandory/reicast/Reicast",
-   "main_sha": "d8c387b7d004946a97085a3731c3867e949277c62b1edc18b123128431f0352d",
+   "main_sha": "c270c445f9c7ca31377dd83591aa6902d94564530146501756fec1304a1e528e",
    "room": 9502720,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/reicast-2026123002/reicast.zip",
-   "sha256": "3fd64fbd68de4a050d7e381477fa13c5143092688ef4b9350a5440e374e3b8c6",
-   "size": 970736,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/reicast-2027010101/reicast.zip",
+   "sha256": "0377a8a9bef57979f0bad97cc0670f96a930a96fd300f77e9672dd96cd22abbd",
+   "size": 973907,
    "known": {
+    "c270c445f9c7ca31377dd83591aa6902d94564530146501756fec1304a1e528e": 2027010101,
     "d8c387b7d004946a97085a3731c3867e949277c62b1edc18b123128431f0352d": 2026123002,
     "64408f74dfd8ec16028310fa09c26133c047e0dd6bd93bb81ea6e6db1d7d7abb": 2026123001
+   },
+   "settings": {}
+  },
+  {
+   "id": "flycastrophe",
+   "kind": "port",
+   "title": "Flycastrophe (Atomiswave, Dreamcast)",
+   "needs": "your own Atomiswave games (.zip) and Dreamcast games (.chd, .gdi or .cue) in pandory/flycastrophe/games and your own BIOS files in pandory/flycastrophe/data, see README.txt in pandory/flycastrophe",
+   "section": "Emulators",
+   "version": 2027010101,
+   "main": "pandory/flycastrophe/Flycastrophe",
+   "main_sha": "abc2ddd09e9021947809c988552b27a707445b26d750040f326cb756cc988924",
+   "room": 28016640,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/flycastrophe-2027010101/flycastrophe.zip",
+   "sha256": "aa8ade6a111210ab8fce81fa7c414a21152094fc35f1fe38520b69670299ec19",
+   "size": 6208782,
+   "known": {
+    "abc2ddd09e9021947809c988552b27a707445b26d750040f326cb756cc988924": 2027010101
    },
    "settings": {}
   },
