@@ -318,14 +318,16 @@
    "title": "Flycastrophe (Atomiswave, Dreamcast)",
    "needs": "your own Atomiswave games (.zip) and Dreamcast games (.chd, .gdi or .cue) in pandory/flycastrophe/games and your own BIOS files in pandory/flycastrophe/data, see README.txt in pandory/flycastrophe",
    "section": "Emulators",
-   "version": 2027010101,
+   "version": 2027010103,
    "main": "pandory/flycastrophe/Flycastrophe",
-   "main_sha": "abc2ddd09e9021947809c988552b27a707445b26d750040f326cb756cc988924",
+   "main_sha": "d6ab4cf8df45e82e49c31bd14975117218f04f49fee0f865354a4cca53400760",
    "room": 28016640,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/flycastrophe-2027010101/flycastrophe.zip",
-   "sha256": "aa8ade6a111210ab8fce81fa7c414a21152094fc35f1fe38520b69670299ec19",
-   "size": 6208782,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/flycastrophe-2027010103/flycastrophe.zip",
+   "sha256": "c486c4c13c8b07c42398b26c8c94ed47156d0bf1e35a976334c66ee2e39a181a",
+   "size": 6208987,
    "known": {
+    "d6ab4cf8df45e82e49c31bd14975117218f04f49fee0f865354a4cca53400760": 2027010103,
+    "5138e0e82ee131b6b4dd5d45ea82b494d1dac5a4894c0a67afe05b772bd411ae": 2027010102,
     "abc2ddd09e9021947809c988552b27a707445b26d750040f326cb756cc988924": 2027010101
    },
    "settings": {}
