@@ -599,13 +599,13 @@
    "title": "EmulationStation, the menu",
    "needs": "",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010102,
+   "version": 2027010103,
    "main": "pandory/es/es",
-   "main_sha": "fa52737cd73408590c85f369bda3c153bbb1d5616e9be5fd37378144742b014a",
-   "room": 190087168,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010102/es-pandory-82.zip",
-   "sha256": "500a91e4b8beb790495127a13fdfdfc29735ead5f409a891e2bcd8609b92b33b",
-   "size": 66086315,
+   "main_sha": "3016b9b049757702cbafa895e8ca226b45ac56b09cb85f3683f8f9e375f422f9",
+   "room": 190447616,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010103/es-pandory-83.zip",
+   "sha256": "3612b9ebf2a0f2bc1296d68c75fd640150424dbfee1d1a3ce23951b46f56fbed",
+   "size": 66113005,
    "for": "pandory",
    "once": [
     "pandory/hypseus/singe/lbh/lbh.commands",
@@ -617,6 +617,7 @@
    ],
    "known": {
     "fa52737cd73408590c85f369bda3c153bbb1d5616e9be5fd37378144742b014a": 2027010102,
+    "3016b9b049757702cbafa895e8ca226b45ac56b09cb85f3683f8f9e375f422f9": 2027010103,
     "33f11769bee82a33516a024316cb845aa3dd8df69d3fd908688a60165c9c33b6": 2027010101,
     "14c5e80c7f237d90366082143546e79f28086344315aa977027629a7d9c1501e": 2026122801,
     "25b8b1629331d1163c0f0cf9dad321ccb69b166ade7689949f3db018cc645b98": 2026122701,
@@ -975,8 +976,8 @@
    },
    "settings": {},
    "url": "files/start-2027010102.zip",
-   "sha256": "0463441e95502bbe02a5798b097a99712f7a3e9fce24d9fce93a01189dd6900c",
-   "size": 148111,
+   "sha256": "b14accd638ec62e7149631b43c093806e14f458a3103e6ee575a9020b51785d5",
+   "size": 148110,
    "for": "any"
   },
   {
@@ -984,9 +985,9 @@
    "kind": "part",
    "title": "EmulationStation, the menu",
    "main": "kiwilaser/es/es",
-   "room": 59122013,
-   "version": 2027010104,
-   "main_sha": "e461bfa789d7d41619979c1fb88bc07a0f5bec0c5164f2445c378f0f2ce1a07d",
+   "room": 59348875,
+   "version": 2027010201,
+   "main_sha": "e17e3ec8c4e9f940aa7aa2e24a3ec81f10d349b660adffbd7b8aadbbe2dc910d",
    "known": {
     "fb0d331b2703407ed1d8dfd048dc460fd7aad3f168c13c80f5c3045f7e720df2": 2026122701,
     "492bee9b3983a831db7b690c9b77e680ec6fa8906a8d2e9f763906b9e9f12409": 2026122801,
@@ -994,7 +995,8 @@
     "0a96d94e780ea358ec42ee070b95e7706f100a133e90923cbac581a3b8361277": 2026122803,
     "a50966f41f420b13b06b5d43345008a34d043b5cd5e52c39e89dc01619f60edc": 2027010101,
     "6c286c6aeb8fe44b2f210dd928b877697121850cf30486eaf12348d54b773b59": 2027010103,
-    "e461bfa789d7d41619979c1fb88bc07a0f5bec0c5164f2445c378f0f2ce1a07d": 2027010104
+    "e461bfa789d7d41619979c1fb88bc07a0f5bec0c5164f2445c378f0f2ce1a07d": 2027010104,
+    "e17e3ec8c4e9f940aa7aa2e24a3ec81f10d349b660adffbd7b8aadbbe2dc910d": 2027010201
    },
    "settings": {
     "kiwilaser/es/defaults/es_input.cfg": [
@@ -1025,9 +1027,9 @@
      "785d12d475b2c9230aa58dd2d3fb76761a3d09da79c15a510ce6b3197c310d9f"
     ]
    },
-   "url": "files/menu-2027010104.zip",
-   "sha256": "b9a2d1d628b8c52ed85dc07d05c5e59feaacd39ea03402a34c06c0e554ca88a1",
-   "size": 25250503,
+   "url": "files/menu-2027010201.zip",
+   "sha256": "1e42f64c52137c339fd7e5e0bea0bd9c132788bbc5f6cf37e9fdaedcdcc82615",
+   "size": 25277798,
    "for": "any"
   },
   {
