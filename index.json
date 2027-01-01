@@ -960,6 +960,26 @@
    }
   },
   {
+   "id": "start",
+   "kind": "part",
+   "title": "Kiwilaser start-up: starts from the card slot too (install the menu with it)",
+   "main": "kiwilaser/kiwilaser",
+   "room": 416233,
+   "version": 2027010102,
+   "main_sha": "c2b4df6098b6c31379fc1635cd249ff7f706f7ec7b35dbe6c08d8b926c9108a3",
+   "known": {
+    "b3a962ca0ebd37fa97e4094b6cdfcdc61ce659d162c66de093a72065798cbf2c": 2026122701,
+    "e150f882883a21ee50a66fbf14220355d7fe7f3768c7dae5ffd8929d8e565605": 2026122901,
+    "9daad331560e2a3f6546fd5926a3bf9e31a20eefd37f3a59babca7975994f115": 2027010101,
+    "c2b4df6098b6c31379fc1635cd249ff7f706f7ec7b35dbe6c08d8b926c9108a3": 2027010102
+   },
+   "settings": {},
+   "url": "files/start-2027010102.zip",
+   "sha256": "0463441e95502bbe02a5798b097a99712f7a3e9fce24d9fce93a01189dd6900c",
+   "size": 148111,
+   "for": "any"
+  },
+  {
    "id": "menu",
    "kind": "part",
    "title": "EmulationStation, the menu",
