@@ -1,7 +1,7 @@
 {
  "format": 1,
  "installer": {
-  "version": 20270104,
+  "version": 20270105,
   "url": "https://github.com/Kiwi-Laser/installer/releases"
  },
  "packs": [
