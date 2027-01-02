@@ -599,13 +599,13 @@
    "title": "EmulationStation, the menu",
    "needs": "",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010201,
+   "version": 2027010202,
    "main": "pandory/es/es",
    "main_sha": "dcfda6d1c2b6b1a6e789939d123540acb512f49f88c95b04912d9c89c7ebf713",
-   "room": 191528960,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010201/es-pandory-87.zip",
-   "sha256": "71480c70ec84e90739c2b8c7fda58f2ad0a2b4cfc541b99ea2a73ef58b88a3a3",
-   "size": 66357935,
+   "room": 191594496,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010202/es-pandory-88.zip",
+   "sha256": "4c87e8a88a55e348cb364f0743e4b8cfab9573ab908f56dc18d93932313c4f6d",
+   "size": 66359324,
    "for": "pandory",
    "once": [
     "pandory/hypseus/singe/lbh/lbh.commands",
@@ -997,8 +997,8 @@
    "kind": "part",
    "title": "EmulationStation, the menu",
    "main": "kiwilaser/es/es",
-   "room": 59771102,
-   "version": 2027010205,
+   "room": 59774317,
+   "version": 2027010206,
    "main_sha": "e181c5bdee0240fe7d533b3b5d19f268f422a4346db170e186fbb96ad807e6dc",
    "known": {
     "fb0d331b2703407ed1d8dfd048dc460fd7aad3f168c13c80f5c3045f7e720df2": 2026122701,
@@ -1043,9 +1043,9 @@
      "785d12d475b2c9230aa58dd2d3fb76761a3d09da79c15a510ce6b3197c310d9f"
     ]
    },
-   "url": "files/menu-2027010205.zip",
-   "sha256": "f08e8e0267c3c4c353268397f9fc69ed6082ea5f626cc5de1dfabd46a61158de",
-   "size": 25521716,
+   "url": "files/menu-2027010206.zip",
+   "sha256": "5cb40558e799f07b91143c8fe6a50ea1584004c5eef3be190de3b35f84f21984",
+   "size": 25523092,
    "for": "any"
   },
   {
