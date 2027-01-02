@@ -809,15 +809,16 @@
    "title": "OpenBOR 6297",
    "needs": "paks in pandory/openbor/Paks",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010201,
+   "version": 2027010202,
    "main": "pandory/openbor/OpenBOR",
-   "main_sha": "a45295740f3cde271b4d25acd68c60baafe43bd121e8e421eb11a2f6b842ed6d",
+   "main_sha": "8482aa10af2118fdfd10bfc82a5ae80bb3fd4dddca61ca1a6589bba6d367d49a",
    "room": 4030464,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6297-2027010201/openbor6297.zip",
-   "sha256": "faf1e84d590fcdb8a0c7a620d33470c018b951218e6c3a6b44b1e9e8b7161e4b",
-   "size": 1935587,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6297-2027010202/openbor6297.zip",
+   "sha256": "d6d0111b716d5b1906e1a6efc6b90b7277fe1435fc7ad03137a3b9f3d7785638",
+   "size": 1935592,
    "for": "pandory",
    "known": {
+    "8482aa10af2118fdfd10bfc82a5ae80bb3fd4dddca61ca1a6589bba6d367d49a": 2027010202,
     "a45295740f3cde271b4d25acd68c60baafe43bd121e8e421eb11a2f6b842ed6d": 2027010201,
     "61a25a309b3ef34a92207ae98c2055297cf918902dcb2b693ac8d81833a9aff3": 2026121501
    },
@@ -1231,16 +1232,16 @@
    "title": "OpenBOR",
    "main": "kiwilaser/openbor/openbor-6391/OpenBOR",
    "room": 4774673,
-   "version": 2027010201,
+   "version": 2027010202,
    "main_sha": "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092",
    "known": {
     "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c": 2026122701,
     "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092": 2027010201
    },
    "settings": {},
-   "url": "files/openbor-2027010201.zip",
-   "sha256": "cd3614ff45d73d33200d89114357e3e1e5c5d3547a94f818e52ab2571ad88d03",
-   "size": 2632486,
+   "url": "files/openbor-2027010202.zip",
+   "sha256": "f750a89d31fb8cb250c68d7739834fbcbcc3d9aa840bd08f41a91bc8314c3012",
+   "size": 2632493,
    "for": "any"
   }
  ]
