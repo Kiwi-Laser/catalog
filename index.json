@@ -599,13 +599,13 @@
    "title": "EmulationStation, the menu",
    "needs": "",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010104,
+   "version": 2027010201,
    "main": "pandory/es/es",
-   "main_sha": "6667e45810dcbf79e81c9863b52570ff0853f392d4f039fe24c84aa2df3ade29",
-   "room": 191430656,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010104/es-pandory-86.zip",
-   "sha256": "3d379cc77be3b09039a5d964bc07427a07d3744d23e0d4beaf37c76a30b7fff4",
-   "size": 66352006,
+   "main_sha": "dcfda6d1c2b6b1a6e789939d123540acb512f49f88c95b04912d9c89c7ebf713",
+   "room": 191528960,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-es-2027010201/es-pandory-87.zip",
+   "sha256": "71480c70ec84e90739c2b8c7fda58f2ad0a2b4cfc541b99ea2a73ef58b88a3a3",
+   "size": 66357935,
    "for": "pandory",
    "once": [
     "pandory/hypseus/singe/lbh/lbh.commands",
@@ -616,6 +616,7 @@
     "roms_pandory/scripts/ob6391.sh"
    ],
    "known": {
+    "dcfda6d1c2b6b1a6e789939d123540acb512f49f88c95b04912d9c89c7ebf713": 2027010201,
     "6667e45810dcbf79e81c9863b52570ff0853f392d4f039fe24c84aa2df3ade29": 2027010104,
     "3016b9b049757702cbafa895e8ca226b45ac56b09cb85f3683f8f9e375f422f9": 2027010103,
     "fa52737cd73408590c85f369bda3c153bbb1d5616e9be5fd37378144742b014a": 2027010102,
@@ -751,26 +752,27 @@
    "title": "MAME 2010",
    "needs": "MAME 0.139 games in roms/mame2010",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010101,
+   "version": 2027010201,
    "main": "pandory/mame/mame",
    "main_sha": "636f92c40ca02a849b8e3a1e62ce86866e28518794d522ddb223b0b0ec9c10ae",
    "room": 31817728,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mame-2027010101/mame.zip",
-   "sha256": "56328697461f5e3b38bec13729a81cfb3e8b5d0ff98b2dfde781eab8c59d9ae8",
-   "size": 12067399,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mame-2027010201/mame.zip",
+   "sha256": "1c3eb83b1e4baa78cb2bef8ecfe26860236ece3ac68ddba2fce4b375ed039c5c",
+   "size": 12067554,
    "for": "pandory",
    "known": {
     "636f92c40ca02a849b8e3a1e62ce86866e28518794d522ddb223b0b0ec9c10ae": 2026122801,
     "7e6549ac1e1c04483a813d2ea73e0c70603914fc7e1ba21a8b32413e6f22c226": 2026121501
    },
    "settings": {
+    "pandory/mame/ctrlr/pandory.cfg": [
+     "c2c7d647e1c380a36de4ad195b756d6029b2bf00fd456107a675b5119acccf68",
+     "39109ec2481f89f1cd638ae512e0f899026450ffa78caca5b7f6a84f9a453bdc",
+     "38f9c1c10bc48a13cfe1503586456bb41a7d8897bbd475e3fcc13e7421a7be4a"
+    ],
     "pandory/mame/mame.ini": [
      "5016b587ded4e4ab21445950f8dd1c492ad8551e9340c8d1ea85f2f4c2c23af5",
      "2a02c2846e026a40445d697117b8d6ff3ec0fc3cdd28521c27031d9809aeff75"
-    ],
-    "pandory/mame/ctrlr/pandory.cfg": [
-     "39109ec2481f89f1cd638ae512e0f899026450ffa78caca5b7f6a84f9a453bdc",
-     "38f9c1c10bc48a13cfe1503586456bb41a7d8897bbd475e3fcc13e7421a7be4a"
     ]
    }
   },
@@ -780,23 +782,24 @@
    "title": "MAME 2010 for CRT TVs (ALPHA, not tested on a real CRT)",
    "needs": "a CRT TV or 15 kHz monitor: never use it on a computer monitor. Set the box to 384x224 first. MAME 0.139 games in roms/mame2010",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2027010101,
+   "version": 2027010201,
    "main": "pandory/mame_crt/mame",
    "main_sha": "57759541c41cba4d0803f63738c89763ea6c3f2be5f21cb985ef7c9fb8b7599d",
    "room": 31850496,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mame-crt-2027010101/mame_crt.zip",
-   "sha256": "b2c307971626be04af866bcff7744b6f8050f89688c47229528f031f196a8518",
-   "size": 12080691,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-mame-crt-2027010201/mame_crt.zip",
+   "sha256": "d2ec55c2d9258d6679dab5d9da0ca2b0d6a9d1ff1140cf5efb8b52bb0b79d07a",
+   "size": 12080848,
    "for": "pandory",
    "known": {
     "57759541c41cba4d0803f63738c89763ea6c3f2be5f21cb985ef7c9fb8b7599d": 2027010101
    },
    "settings": {
+    "pandory/mame_crt/ctrlr/pandory.cfg": [
+     "c2c7d647e1c380a36de4ad195b756d6029b2bf00fd456107a675b5119acccf68",
+     "39109ec2481f89f1cd638ae512e0f899026450ffa78caca5b7f6a84f9a453bdc"
+    ],
     "pandory/mame_crt/mame.ini": [
      "2a02c2846e026a40445d697117b8d6ff3ec0fc3cdd28521c27031d9809aeff75"
-    ],
-    "pandory/mame_crt/ctrlr/pandory.cfg": [
-     "39109ec2481f89f1cd638ae512e0f899026450ffa78caca5b7f6a84f9a453bdc"
     ]
    }
   },
@@ -806,15 +809,16 @@
    "title": "OpenBOR 6297",
    "needs": "paks in pandory/openbor/Paks",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026121501,
+   "version": 2027010201,
    "main": "pandory/openbor/OpenBOR",
-   "main_sha": "61a25a309b3ef34a92207ae98c2055297cf918902dcb2b693ac8d81833a9aff3",
+   "main_sha": "a45295740f3cde271b4d25acd68c60baafe43bd121e8e421eb11a2f6b842ed6d",
    "room": 4030464,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6297-2026121501/openbor6297.zip",
-   "sha256": "77a3d5cf4e386663971f1a38ed8a10aa883329680fd3ef9054b6c264b29da16b",
-   "size": 1934890,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6297-2027010201/openbor6297.zip",
+   "sha256": "faf1e84d590fcdb8a0c7a620d33470c018b951218e6c3a6b44b1e9e8b7161e4b",
+   "size": 1935587,
    "for": "pandory",
    "known": {
+    "a45295740f3cde271b4d25acd68c60baafe43bd121e8e421eb11a2f6b842ed6d": 2027010201,
     "61a25a309b3ef34a92207ae98c2055297cf918902dcb2b693ac8d81833a9aff3": 2026121501
    },
    "settings": {}
@@ -825,15 +829,16 @@
    "title": "OpenBOR 6391",
    "needs": "paks in pandory/openbor/openbor-6391/Paks",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026121501,
+   "version": 2027010201,
    "main": "pandory/openbor/openbor-6391/OpenBOR",
-   "main_sha": "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c",
+   "main_sha": "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092",
    "room": 4423680,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6391-2026121501/openbor-6391.zip",
-   "sha256": "96877f8dec9726532d45af2e1ce0bf6eeabde0dcad090870b931a65245f1364c",
-   "size": 2074046,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-openbor6391-2027010201/openbor-6391.zip",
+   "sha256": "06e9d079ab8ba9052738c024676e2bfacd340adf5ba8abe2da8c6ca3ad1893e8",
+   "size": 2075226,
    "for": "pandory",
    "known": {
+    "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092": 2027010201,
     "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c": 2026121501
    },
    "settings": {}
@@ -844,15 +849,16 @@
    "title": "Geolith (Neo Geo)",
    "needs": "Neo Geo games as .neo files, see pandory/geolith/README.txt",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026122501,
+   "version": 2027010201,
    "main": "pandory/geolith/geolith",
-   "main_sha": "a4a7977c36a3a2791aa8917349f999801b22a41ff7c8cc94e0a758da0016d6f2",
+   "main_sha": "2f6f6ba7eb47b974d4eadcd1568ac71f3150a3ff212484feada4e1dc121f301c",
    "room": 1081344,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-geolith-2026122501/geolith.zip",
-   "sha256": "6dcca7efaf592678d19615fd7bd9d0df223d5c773990d9b52afe0ec7c05dbf74",
-   "size": 386107,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-geolith-2027010201/geolith.zip",
+   "sha256": "0bb687c56adbf2ba58e0998641688200ec9870b068fd77a4c3c23ead14bd1d2b",
+   "size": 386721,
    "for": "pandory",
    "known": {
+    "2f6f6ba7eb47b974d4eadcd1568ac71f3150a3ff212484feada4e1dc121f301c": 2027010201,
     "a4a7977c36a3a2791aa8917349f999801b22a41ff7c8cc94e0a758da0016d6f2": 2026122501
    },
    "settings": {}
@@ -863,15 +869,16 @@
    "title": "Nestopia (NES)",
    "needs": "NES games in roms_fc",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026122102,
+   "version": 2027010201,
    "main": "pandory/nestopia/nestopia",
-   "main_sha": "f5657952e1b496ca6f099e9545ed5b0cd6aa4da3b08bd4ccc0d91c93fd9b675d",
+   "main_sha": "04677854aecaeaf5c00311f83eafcfc547f92ee396a2e96a6e22620d7f5800a9",
    "room": 2260992,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-nestopia-2026122102/nestopia.zip",
-   "sha256": "2080b5d8a2ff0d5ddccb5b37965ceffe9cb05092981f8b7892b1188fee4f3460",
-   "size": 612519,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-nestopia-2027010201/nestopia.zip",
+   "sha256": "c25391383cb3e17b04a4d90d571b549f943b3b04fa7f2167ea8fee2e74c233af",
+   "size": 612826,
    "for": "pandory",
    "known": {
+    "04677854aecaeaf5c00311f83eafcfc547f92ee396a2e96a6e22620d7f5800a9": 2027010201,
     "f5657952e1b496ca6f099e9545ed5b0cd6aa4da3b08bd4ccc0d91c93fd9b675d": 2026122102
    },
    "settings": {}
@@ -882,15 +889,16 @@
    "title": "Snes9x (SNES)",
    "needs": "SNES games in roms_sfc",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026123001,
+   "version": 2027010201,
    "main": "pandory/snes9x/snes9x",
-   "main_sha": "e35223677c66fea235874e8cb345fd21162af56379514a570813f4dcd0745410",
+   "main_sha": "0a7890c7a65a2f91c9a182611cec4f72dc47d324cc66641bdcd7097321191eac",
    "room": 2129920,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-snes9x-2026123001/snes9x.zip",
-   "sha256": "698f241bae02cdb599c30a677cd925cba035a5fae4377648711ae4befa9e8844",
-   "size": 893487,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-snes9x-2027010201/snes9x.zip",
+   "sha256": "3ba25839e27de4d9cbb2c5747c906e4422e947a316ea4ce94d837fc1328a0bc5",
+   "size": 893620,
    "for": "pandory",
    "known": {
+    "0a7890c7a65a2f91c9a182611cec4f72dc47d324cc66641bdcd7097321191eac": 2027010201,
     "e35223677c66fea235874e8cb345fd21162af56379514a570813f4dcd0745410": 2026123001,
     "8e84377fbf7b21e36ed77ad6397e3cfeb3441bf79a8ada6fc17aa7a8235a6d57": 2026121601
    },
@@ -902,15 +910,16 @@
    "title": "Genesis Plus GX (Mega Drive)",
    "needs": "Mega Drive games in roms_md",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026121701,
+   "version": 2027010201,
    "main": "pandory/genesis/genesis_plus_gx",
-   "main_sha": "cfa71ecfaf73827a21fe8c5b3d8e00be36fa0e0495611d9eb5381cbe276da7c6",
+   "main_sha": "c6b8e0489f4a1df6777e226d27167d68b29916e1e25f76f8becb9deb9dd1f81a",
    "room": 2326528,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-genesis-2026121701/genesis.zip",
-   "sha256": "4f19f6935dd41143e53f4b9c30bc3c7a20c9a1b730fcd5009574fa4a8569bd38",
-   "size": 571673,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-genesis-2027010201/genesis.zip",
+   "sha256": "162fd8ace0029e6f9f09baea2484de7545180b317d534d0ad1a32106d45b23b6",
+   "size": 572358,
    "for": "pandory",
    "known": {
+    "c6b8e0489f4a1df6777e226d27167d68b29916e1e25f76f8becb9deb9dd1f81a": 2027010201,
     "cfa71ecfaf73827a21fe8c5b3d8e00be36fa0e0495611d9eb5381cbe276da7c6": 2026121701
    },
    "settings": {}
@@ -921,15 +930,16 @@
    "title": "VICE (C64)",
    "needs": "C64 games, see pandory/vice/README.txt",
    "section": "For cards that run Pandory: menu, RetroArch, emulators",
-   "version": 2026123001,
+   "version": 2027010201,
    "main": "pandory/vice/x64sc",
-   "main_sha": "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9",
+   "main_sha": "0eaf7cfa3451ebaac630da404b0798c588a1b4847bd59a02788f36096329d4bd",
    "room": 19988480,
-   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-vice-2026123001/vice_c64.zip",
-   "sha256": "baceaf0090f9f11ff76f6332a3f64a4edc44249747256f5e866f395912bfec4b",
-   "size": 2154364,
+   "url": "https://github.com/Kiwi-Laser/catalog/releases/download/pandory-vice-2027010201/vice_c64.zip",
+   "sha256": "d852f40d694414f69e7ea22b9107d938bab24254e6a3a208fc84b5f2e73da95f",
+   "size": 2190472,
    "for": "pandory",
    "known": {
+    "0eaf7cfa3451ebaac630da404b0798c588a1b4847bd59a02788f36096329d4bd": 2027010201,
     "899fe3dcce2ca562c3d891a317b2e78bebbdce598cf2ee781f857385a97628d9": 2026121601
    },
    "settings": {}
@@ -977,8 +987,8 @@
    },
    "settings": {},
    "url": "files/start-2027010102.zip",
-   "sha256": "8f8fb9e2aaef395cb5bbd7b9fc87f78f515ab4cd85c8767611b760b0745944e9",
-   "size": 148110,
+   "sha256": "d6812953f6ad2e41fab87589f17c675c4172e9ddbae51344e2a4107ec1fc4130",
+   "size": 148111,
    "for": "any"
   },
   {
@@ -986,9 +996,9 @@
    "kind": "part",
    "title": "EmulationStation, the menu",
    "main": "kiwilaser/es/es",
-   "room": 59756619,
-   "version": 2027010204,
-   "main_sha": "4f466a7f48bbee628b9f94e1b630e48107414f3b4665415b5f0d72a8c6e699e2",
+   "room": 59771102,
+   "version": 2027010205,
+   "main_sha": "e181c5bdee0240fe7d533b3b5d19f268f422a4346db170e186fbb96ad807e6dc",
    "known": {
     "fb0d331b2703407ed1d8dfd048dc460fd7aad3f168c13c80f5c3045f7e720df2": 2026122701,
     "492bee9b3983a831db7b690c9b77e680ec6fa8906a8d2e9f763906b9e9f12409": 2026122801,
@@ -1000,7 +1010,8 @@
     "e17e3ec8c4e9f940aa7aa2e24a3ec81f10d349b660adffbd7b8aadbbe2dc910d": 2027010201,
     "c9a9e885df0929cabc153fa4a959644e1988bfca73a41c25eaee7fe4f1a8d8cc": 2027010202,
     "3a3d15c8c03755fe6c3c4b3a7f0deb5713fe6ec77f5c8c3c419b751c3ee401f6": 2027010203,
-    "4f466a7f48bbee628b9f94e1b630e48107414f3b4665415b5f0d72a8c6e699e2": 2027010204
+    "4f466a7f48bbee628b9f94e1b630e48107414f3b4665415b5f0d72a8c6e699e2": 2027010204,
+    "e181c5bdee0240fe7d533b3b5d19f268f422a4346db170e186fbb96ad807e6dc": 2027010205
    },
    "settings": {
     "kiwilaser/es/defaults/es_input.cfg": [
@@ -1031,9 +1042,9 @@
      "785d12d475b2c9230aa58dd2d3fb76761a3d09da79c15a510ce6b3197c310d9f"
     ]
    },
-   "url": "files/menu-2027010204.zip",
-   "sha256": "ad31bc3ee287f77e3a8029978051c9bdd599b64dbc3ecee6ce59afd97f477823",
-   "size": 25517013,
+   "url": "files/menu-2027010205.zip",
+   "sha256": "f08e8e0267c3c4c353268397f9fc69ed6082ea5f626cc5de1dfabd46a61158de",
+   "size": 25521716,
    "for": "any"
   },
   {
@@ -1071,8 +1082,8 @@
    "kind": "part",
    "title": "MAME 2010",
    "main": "kiwilaser/mame/mame",
-   "room": 31200050,
-   "version": 2027010101,
+   "room": 31200464,
+   "version": 2027010201,
    "main_sha": "ceb68ce5db60263ccd464435f91faf92d492b38d8d10ca2edf6bfbab0d64123e",
    "known": {
     "bf32d3631a4cd8f466407409713fad9b9df448962aa3934cea7e12bc1b01e0d3": 2026122701,
@@ -1081,16 +1092,17 @@
    "settings": {
     "kiwilaser/mame/ctrlr/kiwilaser.cfg": [
      "2c4c2a652a0711c1e78706459d32b92b3da9ab31a8545884ab182cfa5794e098",
-     "cf4bfd08aab4195f34e7bf827f81ec8e08e8063c69d02cb90bc529a92249d891"
+     "cf4bfd08aab4195f34e7bf827f81ec8e08e8063c69d02cb90bc529a92249d891",
+     "4b4f165c49d10c51d0988d3214ae28a0174191ea80ccf2dc2ad41bc762b7c2f0"
     ],
     "kiwilaser/mame/mame.ini": [
      "070d2991546fbd1a4dace94ace9fe0e3f8ec29a340ad252a2f5dd7295ebb3632",
      "3c3581e03e8fbfac7067150fde658471504cb19133be4c5e8cb75a4cdfb10d25"
     ]
    },
-   "url": "files/mame-2027010101.zip",
-   "sha256": "68c4cd21e4c0365f6c75ea3ef6a23c8309f4aba848b3eca0ec66a7ab94376aee",
-   "size": 12073351,
+   "url": "files/mame-2027010201.zip",
+   "sha256": "202afb671d277f0927da48590f32facd67521c13cfe0f5ec9c2e6097cdcd5ab7",
+   "size": 12073509,
    "for": "normal"
   },
   {
@@ -1098,8 +1110,8 @@
    "kind": "part",
    "title": "MAME 2010",
    "main": "kiwilaser/mame/mame",
-   "room": 31213894,
-   "version": 2027010101,
+   "room": 31214308,
+   "version": 2027010201,
    "main_sha": "7afbddd4102184632c9c8f1a1c337cbbb49ac5af8b3836ec905fcbe47febf53b",
    "known": {
     "7afbddd4102184632c9c8f1a1c337cbbb49ac5af8b3836ec905fcbe47febf53b": 2026122802
@@ -1107,33 +1119,53 @@
    "settings": {
     "kiwilaser/mame/ctrlr/kiwilaser.cfg": [
      "2c4c2a652a0711c1e78706459d32b92b3da9ab31a8545884ab182cfa5794e098",
-     "cf4bfd08aab4195f34e7bf827f81ec8e08e8063c69d02cb90bc529a92249d891"
+     "cf4bfd08aab4195f34e7bf827f81ec8e08e8063c69d02cb90bc529a92249d891",
+     "4b4f165c49d10c51d0988d3214ae28a0174191ea80ccf2dc2ad41bc762b7c2f0"
     ],
     "kiwilaser/mame/mame.ini": [
      "070d2991546fbd1a4dace94ace9fe0e3f8ec29a340ad252a2f5dd7295ebb3632"
     ]
    },
-   "url": "files/mame-crt-2027010101.zip",
-   "sha256": "c21914004ac51d5a3ec0823c9bf0fa85846268f12b1ea5d8834cb90b359d06ad",
-   "size": 12083040,
+   "url": "files/mame-crt-2027010201.zip",
+   "sha256": "2b1248790cfd82263c000ce578aafc17b58b52b746dfb4e517de57bdf7222911",
+   "size": 12083199,
    "for": "crt"
+  },
+  {
+   "id": "geolith",
+   "kind": "part",
+   "title": "Geolith (Neo Geo)",
+   "main": "kiwilaser/geolith/geolith",
+   "room": 797030,
+   "version": 2027010201,
+   "main_sha": "bd707522827b5cb2d9e0a33a1d8bb922710a9831423e53fb48ab49cd3e2e2724",
+   "known": {
+    "8234a4251c8607890e04289eb57dcc033af369b0259ce373aa770b8f193beb80": 2026122701,
+    "bd707522827b5cb2d9e0a33a1d8bb922710a9831423e53fb48ab49cd3e2e2724": 2027010201
+   },
+   "settings": {},
+   "url": "files/geolith-2027010201.zip",
+   "sha256": "2de7b770b241715eb5745d08efe9712c72d574dff30cd294d3c91f36e418944c",
+   "size": 385105,
+   "for": "any"
   },
   {
    "id": "nestopia",
    "kind": "part",
    "title": "Nestopia (NES)",
    "main": "kiwilaser/nestopia/nestopia",
-   "room": 1911783,
-   "version": 2027010201,
-   "main_sha": "0bad684d171d73bedf545fd45844cafff01de9c94be6489c20f794c5638f0f9e",
+   "room": 1915532,
+   "version": 2027010202,
+   "main_sha": "a9ca135d7be14942e8cf65538a888c7d3afc03ce8b1d8caaf65c5ccae77c2e59",
    "known": {
     "7399647ea5389a316f98762301846ee9b7dd422f6ef12e027dab700d21d210ae": 2026122701,
-    "0bad684d171d73bedf545fd45844cafff01de9c94be6489c20f794c5638f0f9e": 2027010201
+    "0bad684d171d73bedf545fd45844cafff01de9c94be6489c20f794c5638f0f9e": 2027010201,
+    "a9ca135d7be14942e8cf65538a888c7d3afc03ce8b1d8caaf65c5ccae77c2e59": 2027010202
    },
    "settings": {},
-   "url": "files/nestopia-2027010201.zip",
-   "sha256": "d3d759b42f582ab63ebbbaa632d9cb4229c18fb3bffba407c870f23836af9e5c",
-   "size": 611248,
+   "url": "files/nestopia-2027010202.zip",
+   "sha256": "58390681fc1f391b1b1c2d6fe540668b4883f59af550e1681d3b150056d66239",
+   "size": 611408,
    "for": "any"
   },
   {
@@ -1141,18 +1173,19 @@
    "kind": "part",
    "title": "Snes9x (SNES)",
    "main": "kiwilaser/snes9x/snes9x",
-   "room": 1901796,
-   "version": 2027010201,
-   "main_sha": "c3dd9df14b1a5950cbf50a769a2fba0d93963fe3e2298b8b7f1f012ea0a38373",
+   "room": 1902272,
+   "version": 2027010202,
+   "main_sha": "e823f5a7c76baedcc4a22fba6cde9d4224beb8a7ce00b438c975d87a70f7831d",
    "known": {
     "580ced89761e89cf85c9995724b91ffd89572da38f7bc06899680bd206fcd2b4": 2026122701,
     "5d6068c6f04e057240f13a02cab2ce2e28b96b533f574a356d531cf96b8c5e7a": 2026123001,
-    "c3dd9df14b1a5950cbf50a769a2fba0d93963fe3e2298b8b7f1f012ea0a38373": 2027010201
+    "c3dd9df14b1a5950cbf50a769a2fba0d93963fe3e2298b8b7f1f012ea0a38373": 2027010201,
+    "e823f5a7c76baedcc4a22fba6cde9d4224beb8a7ce00b438c975d87a70f7831d": 2027010202
    },
    "settings": {},
-   "url": "files/snes9x-2027010201.zip",
-   "sha256": "c19972f6e5eddaaef83fea59a5badfea9a1ed5ddaf7eebbc8d16e97541cf8667",
-   "size": 893743,
+   "url": "files/snes9x-2027010202.zip",
+   "sha256": "e45b1677970ccda34f29f56f39a02c1256a6d5c73f9203e3ee142c8476e9a552",
+   "size": 893871,
    "for": "any"
   },
   {
@@ -1160,17 +1193,54 @@
    "kind": "part",
    "title": "Genesis Plus GX (Mega Drive)",
    "main": "kiwilaser/genesis/genesis_plus_gx",
-   "room": 1715232,
-   "version": 2027010201,
-   "main_sha": "40264e6a9f163f60457128bc8c04833d12f7a94c0ae2958931bc2dd331391276",
+   "room": 1715514,
+   "version": 2027010202,
+   "main_sha": "b547f8f67cfd3eaa7f87288f9425c6854478eeba5f982c1f38d5f489d2f4558b",
    "known": {
     "13ef634d980f37dc818538f6a354f10c4c8b87ab89f794dba78a4b71bcc31bdb": 2026122701,
-    "40264e6a9f163f60457128bc8c04833d12f7a94c0ae2958931bc2dd331391276": 2027010201
+    "40264e6a9f163f60457128bc8c04833d12f7a94c0ae2958931bc2dd331391276": 2027010201,
+    "b547f8f67cfd3eaa7f87288f9425c6854478eeba5f982c1f38d5f489d2f4558b": 2027010202
    },
    "settings": {},
-   "url": "files/genesis-2027010201.zip",
-   "sha256": "e25a653e6d5f121a2c0074dedcfc252b65236fd0ab3a282320c7cddddac6c6de",
-   "size": 570310,
+   "url": "files/genesis-2027010202.zip",
+   "sha256": "397099e277b81159bb576bc89165d491649cba1ae4d3d4e258919544e234c9de",
+   "size": 570450,
+   "for": "any"
+  },
+  {
+   "id": "vice",
+   "kind": "part",
+   "title": "VICE (C64)",
+   "main": "kiwilaser/vice/x64sc",
+   "room": 6662453,
+   "version": 2027010201,
+   "main_sha": "fb83ef9b4e160d5a26570fbad433927784d570bd1a6133b3a7fbcdf2b2b219be",
+   "known": {
+    "803b9e1fab21190aab648f055ad3ddd7af0391abb2babcb80a7959a7f8c52837": 2026122701,
+    "fb83ef9b4e160d5a26570fbad433927784d570bd1a6133b3a7fbcdf2b2b219be": 2027010201
+   },
+   "settings": {},
+   "url": "files/vice-2027010201.zip",
+   "sha256": "0b8a53939551a547996cef963cfacada13f5301c9ea29af5e5ab033f839f2f64",
+   "size": 2184501,
+   "for": "any"
+  },
+  {
+   "id": "openbor",
+   "kind": "part",
+   "title": "OpenBOR",
+   "main": "kiwilaser/openbor/openbor-6391/OpenBOR",
+   "room": 4774673,
+   "version": 2027010201,
+   "main_sha": "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092",
+   "known": {
+    "61b785f551695ef1a7b24947d6535f3b6d506ddbe1e08ba346d022963048ba2c": 2026122701,
+    "0243e15e76a11902e9976e20cd028f4a2c4c6a0382c9a0f0671b7d5d453da092": 2027010201
+   },
+   "settings": {},
+   "url": "files/openbor-2027010201.zip",
+   "sha256": "cd3614ff45d73d33200d89114357e3e1e5c5d3547a94f818e52ab2571ad88d03",
+   "size": 2632486,
    "for": "any"
   }
  ]
